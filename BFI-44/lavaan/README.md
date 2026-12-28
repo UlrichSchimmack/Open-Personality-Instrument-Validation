@@ -1,108 +1,115 @@
-# BFI Validation: Open-Source Replication with lavaan
+# ESCS BFI / Mini-Markers MTMM: lavaan replication
 
-## Overview
+This package translates the final Mplus model for the BFI-10, BFI-S and BFI-44
+validation report into explicit lavaan syntax. It uses 168 indicators and 102
+latent variables, with 745 unique free parameters (168 means and 577
+covariance-model parameters). MODEL=NOCOV is reproduced by disabling automatic
+covariances and specifying all permitted covariances explicitly.
 
-This folder contains an open-source replication of the
-multitrait-multimethod (MTMM) measurement model used to validate
-the BFI-10, BFI-S, and BFI-44.
+## Files
 
-The original analysis was conducted in Mplus. The model was
-translated into lavaan syntax and independently estimated using
-the same data.
+- `BFI_MTMM.lavaan`: all factor loadings, equality labels, fixed loadings,
+  variances, covariances, intercepts, and 531 derived MODEL CONSTRAINT quantities.
+- `run_BFI_MTMM_lavaan.R`: fits the translated model and compares fit,
+  parameter estimates, derived quantities, and intended variance with Mplus.
+- `data_columns.txt`, `analysis_columns.txt`, `reverse_key.txt`: exact
+  final Mplus NAMES, USEVARIABLES and DEFINE recoding lists.
+- `mplus_parameter_reference.csv`: printed Mplus estimates and standard errors,
+  fixed values, labels, starting values and TECH1 parameter IDs.
+- `mplus_derived_reference.csv`: derived parameter estimates and SEs.
+- `mplus_reference_validity.csv`: variance decomposition from the report.
+- `mplus_sample_covariance.csv`, `mplus_sample_means.csv`: direction-keyed
+  sample moments extracted from the final Mplus output (rounded to 3 decimals).
+- `convert.py`: reproducible conversion and TECH1 verification (Python 3,
+  NumPy and pandas).
+- `check_ml.py`: independent Gaussian ML estimation from the printed sample
+  moments (Python 3, NumPy, pandas and SciPy).
+- `python_refit_*.csv` and `python_refit_summary.json`: independent Python
+  re-estimation results; `python_refit.log` documents convergence.
 
-## Measurement Model
+## Fit the actual raw data in lavaan
 
-The model uses self-ratings and aggregate informant ratings
-from the Eugene-Springfield Community Sample (ESCS).
-
-- 542 participants
-- 168 observed indicators
-- 102 latent variables
-- 745 unique free parameters
-- 101 equality constraints
-
-The model distinguishes intended personality trait variance
-from evaluative bias, rater-specific domain variance, facet
-variance, item-specific variance, acquiescence, and residual
-measurement error.
-
-## Replication Results
-
-The lavaan analysis successfully reproduced the Mplus results.
-
-| Statistic | Mplus | lavaan |
-|---|---:|---:|
-| Chi-square | 20298.072 | 20298.072 |
-| Degrees of freedom | 13619 | 13619 |
-| CFI | .881 | .881 |
-| TLI | .878 | .878 |
-| RMSEA | .030 | .030 |
-| Log-likelihood | -99859.197 | -99859.197 |
-| AIC | 201208.395 | 201208.395 |
-| BIC | 204408.368 | 204408.368 |
-
-The lavaan version used for this analysis reported 644 rather
-than 745 free parameters in fitMeasures(). This appears to
-reflect double-counting of equality constraints. The identical
-degrees of freedom and information criteria confirm the
-correct effective parameter count of 745.
-
-## Replication of Validity Estimates
-
-Percentage of variance in scale scores attributable to the
-intended broad cross-rater personality factor:
-
-| Instrument | Rater | Mplus | lavaan |
-|---|---|---:|---:|
-| BFI-10 | Self | 24.20 | 24.20 |
-| BFI-S | Self | 29.55 | 29.53 |
-| BFI-44 | Self | 39.12 | 39.10 |
-| BFI-10 | Informant | 26.24 | 26.27 |
-| BFI-S | Informant | 33.11 | 33.13 |
-| BFI-44 | Informant | 42.01 | 42.06 |
-
-The largest difference in mean validity estimates across
-all ten instrument-rater combinations, including the
-Mini-Markers and combined 84-item instrument, was less than
-0.06 percentage points.
-
-## Reproducing the Analysis
-
-Install R and the lavaan package:
+Use a recent lavaan version (0.6-19 or later). In R:
 
     install.packages("lavaan")
 
-Run the analysis script with the original ESCS data file:
+Unzip the package into a folder alongside the original raw Mplus data file
+(`ESCS_self_avgP_N542.dat`). In the terminal:
 
-    Rscript run_BFI_MTMM_lavaan.R path/to/data.dat
+    Rscript run_BFI_MTMM_lavaan.R
 
-The script generates comparisons of model fit, parameter
-estimates, derived parameters, and variance decompositions.
+Alternatively:
 
-Mplus estimates are used as starting values to facilitate
-convergence, but parameters are freely re-estimated subject
-to the specified model constraints.
+    Rscript run_BFI_MTMM_lavaan.R /path/to/ESCS_self_peer.dat
 
-## Open Science
+The input must be the exact original, un-keyed 178-column file that produces
+542 complete cases on the 168 analysis variables. The final Mplus input
+calls it `ESCS_self_avgP_N542.dat`; a differently named copy is fine
+only if its moments match. The runner verifies N, column order indirectly
+via the keyed means and covariances, and listwise deletion before fitting.
 
-This replication demonstrates that complex item-level MTMM
-measurement models and quantitative estimates of construct
-validity can be reproduced using freely available statistical
-software.
+Mplus estimates from TECH1-verified parameters are used as **starting**
+values, not fixed estimates. This is intended to compare the two optimizers
+at the same solution, not to establish that other initializations cannot
+produce a different solution. Estimation is normal-theory ML using the
+observed information matrix, as in Mplus. Default execution requests
+standard errors. For a faster first pass, append `--no-se`:
 
-The aim is to facilitate independent validation, critical
-evaluation, and improvement of personality instruments.
+    Rscript run_BFI_MTMM_lavaan.R --no-se
 
-## The Psychometric Revolution
+The results are written to `lavaan_results/`, including fit, parameter,
+derived-parameter and validity comparisons. A covariance-only alternative
+using the rounded, already keyed Mplus moments is:
 
-Open data + Open-source software + AI-assisted modeling
-= Independent, quantitative, reproducible validation.
+    Rscript run_BFI_MTMM_lavaan.R --moments --no-se
 
-## Author
+That mode is approximate and must not be reported as an exact raw-data
+replication.
 
-Ulrich Schimmack
-University of Toronto Mississauga
+## Verification already completed
 
-Open Personality Instrument Validation Project (OPIVP)
+The conversion was checked against every parameter in the printed Mplus
+model and the TECH1 matrices: 1,586 explicit parameters in total, 846
+free entries, grouped into precisely 745 **unique** free parameters.
+Fixed loads and the equality-constraint partition match, including the
+explicitly freed covariance groups. The 531 derived expressions were also
+evaluated using the Mplus printed estimates; the maximum difference for
+the reported latent correlations was approximately 0.00165, attributable
+to rounding of input estimates.
 
-https://replicationindex.com/
+The translated parameterization was independently fitted using SciPy
+L-BFGS-B on the rounded 168-by-168 sample covariance matrix. It converged
+in 39 iterations from the printed Mplus parameter estimates.
+
+| Metric | Mplus (raw data) | Independent Python (rounded moments) |
+|---|---:|---:|
+| Free parameters | 745 | 745 |
+| df | 13,619 | 13,619 |
+| Chi-square | 20,298.072 | 20,310.148 |
+| CFI | .881 | .881039 |
+| RMSEA | .030 | .030108 |
+
+The independent estimates agree to a maximum absolute difference of
+0.00391 (RMSE 0.000739) among the 577 covariance-model free parameters.
+The mean difference in the intended broad-trait variance proportions
+for every instrument/rater combination is below 0.05 percentage points;
+the largest difference for an individual domain is approximately
+0.114 percentage points. The slight differences in fit are expected
+because 14,196 unique observed covariances were printed to only three
+decimals.
+
+**Status:** the translation and independent Python verification succeeded.
+The R/lavaan executable was unavailable in the preparation environment;
+the lavaan runner itself has not yet been executed. Exact cross-software
+replication, including standard errors, needs to be confirmed on a
+computer with R/lavaan and the original data file.
+
+## Regenerate the conversion and independent numerical check
+
+    python -m pip install numpy pandas scipy
+    python convert.py ESCS_BFI_MM_MTMM_EVAL_revised_with_CI.inp escs_bfi_mm_mtmm_eval_revised_with_ci.out
+    python check_ml.py
+
+The original Mplus input/output files are part of the main validation
+materials and are not duplicated here. The raw data file is also not
+duplicated.

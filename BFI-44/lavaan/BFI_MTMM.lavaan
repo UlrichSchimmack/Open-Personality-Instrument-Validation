@@ -1,0 +1,1221 @@
+# ESCS BFI + Mini-Markers MTMM — translated from the final Mplus model
+
+# Loadings: every equality label from Mplus is retained.
+
+s_rset =~ 1*s_n1 + -1*s_n2 + 1*s_n3 + 1*s_n4 + -1*s_n5 + 1*s_n6 + -1*s_n7 + 1*s_n8 + 1*s_mm_n1 + 1*s_mm_n2 + 1*s_mm_n3 + 1*s_mm_n4 + 1*s_mm_n6 + 1*s_mm_n7 + -1*s_mm_n5 + -1*s_mm_n8 + 1*s_e1 + -1*s_e2 + 1*s_e3 + 1*s_e4 + -1*s_e5 + 1*s_e6 + -1*s_e7 + 1*s_e8 + 1*s_o1 + 1*s_o2 + 1*s_o3 + 1*s_o4 + 1*s_o5 + 1*s_o6 + -1*s_o7 + 1*s_o8 + -1*s_o9 + 1*s_o10 + -1*s_mm_e1 + 1*s_mm_e2 + 1*s_mm_e3 + 1*s_mm_e4 + -1*s_mm_e5 + -1*s_mm_e6 + 1*s_mm_e7 + -1*s_mm_e8 + 1*s_mm_o1 + 1*s_mm_o2 + 1*s_mm_o3 + 1*s_mm_o4 + 1*s_mm_o5 + 1*s_mm_o6 + -1*s_mm_o7 + -1*s_mm_o8 + -1*s_a1 + 1*s_a2 + -1*s_a3 + 1*s_a4 + 1*s_a5 + -1*s_a6 + 1*s_a7 + -1*s_a8 + 1*s_a9 + -1*s_mm_a1 + 1*s_mm_a2 + -1*s_mm_a3 + 1*s_mm_a4 + -1*s_mm_a5 + 1*s_mm_a6 + -1*s_mm_a7 + 1*s_mm_a8 + 1*s_c1 + -1*s_c2 + 1*s_c3 + -1*s_c4 + -1*s_c5 + 1*s_c6 + 1*s_c7 + 1*s_c8 + -1*s_c9 + -1*s_mm_c1 + -1*s_mm_c2 + 1*s_mm_c3 + -1*s_mm_c4 + 1*s_mm_c5 + 1*s_mm_c6 + -1*s_mm_c7 + 1*s_mm_c8
+p_rset =~ 1*p_e1 + -1*p_e2 + 1*p_e3 + 1*p_e4 + -1*p_e5 + 1*p_e6 + -1*p_e7 + 1*p_e8 + 1*p_o1 + 1*p_o2 + 1*p_o3 + 1*p_o4 + 1*p_o5 + 1*p_o6 + -1*p_o7 + 1*p_o8 + -1*p_o9 + 1*p_o10 + -1*p_mm_e1 + 1*p_mm_e2 + 1*p_mm_e3 + 1*p_mm_e4 + -1*p_mm_e5 + -1*p_mm_e6 + 1*p_mm_e7 + -1*p_mm_e8 + 1*p_mm_o1 + 1*p_mm_o2 + 1*p_mm_o3 + 1*p_mm_o4 + 1*p_mm_o5 + 1*p_mm_o6 + -1*p_mm_o7 + -1*p_mm_o8 + 1*p_n1 + -1*p_n2 + 1*p_n3 + 1*p_n4 + -1*p_n5 + 1*p_n6 + -1*p_n7 + 1*p_n8 + 1*p_mm_n1 + 1*p_mm_n2 + 1*p_mm_n3 + 1*p_mm_n4 + 1*p_mm_n6 + 1*p_mm_n7 + -1*p_mm_n5 + -1*p_mm_n8 + -1*p_a1 + 1*p_a2 + -1*p_a3 + 1*p_a4 + 1*p_a5 + -1*p_a6 + 1*p_a7 + -1*p_a8 + 1*p_a9 + -1*p_mm_a1 + 1*p_mm_a2 + -1*p_mm_a3 + 1*p_mm_a4 + -1*p_mm_a5 + 1*p_mm_a6 + -1*p_mm_a7 + 1*p_mm_a8 + 1*p_c1 + -1*p_c2 + 1*p_c3 + -1*p_c4 + -1*p_c5 + 1*p_c6 + 1*p_c7 + 1*p_c8 + -1*p_c9 + -1*p_mm_c1 + -1*p_mm_c2 + 1*p_mm_c3 + -1*p_mm_c4 + 1*p_mm_c5 + 1*p_mm_c6 + -1*p_mm_c7 + 1*p_mm_c8
+s_eval =~ -1*s_n1 + -1*s_n2 + ev_n3*s_n3 + -1*s_n4 + -1*s_n5 + -1*s_n6 + -1*s_n7 + -1*s_n8 + -1*s_mm_n1 + -1*s_mm_n2 + -1*s_mm_n3 + -1*s_mm_n4 + -1*s_mm_n5 + -1*s_mm_n6 + -1*s_mm_n7 + -1*s_mm_n8 + 1*s_e1 + 1*s_e2 + 1*s_e3 + 1*s_e4 + 1*s_e5 + 1*s_e6 + 1*s_e7 + 1*s_e8 + 1*s_mm_e1 + 1*s_mm_e2 + 1*s_mm_e3 + 1*s_mm_e4 + ev_em5*s_mm_e5 + 1*s_mm_e6 + 1*s_mm_e7 + 1*s_mm_e8 + 1*s_o1 + 1*s_o2 + 1*s_o3 + 1*s_o4 + 1*s_o5 + 1*s_o6 + 1*s_o7 + 1*s_o8 + 1*s_o9 + 1*s_o10 + ev_om1*s_mm_o1 + 1*s_mm_o2 + 1*s_mm_o3 + 1*s_mm_o4 + 1*s_mm_o5 + 1*s_mm_o6 + 1*s_mm_o7 + 1*s_mm_o8 + 1*s_a1 + 1*s_a2 + 1*s_a3 + 1*s_a4 + 1*s_a5 + 1*s_a6 + 1*s_a7 + 1*s_a8 + 1*s_a9 + 1*s_mm_a1 + 1*s_mm_a2 + 1*s_mm_a3 + 1*s_mm_a4 + 1*s_mm_a5 + 1*s_mm_a6 + 1*s_mm_a7 + 1*s_mm_a8 + 1*s_c1 + 1*s_c2 + 1*s_c3 + 1*s_c4 + 1*s_c5 + 1*s_c6 + 1*s_c7 + 1*s_c8 + 1*s_c9 + 1*s_mm_c1 + 1*s_mm_c2 + 1*s_mm_c3 + 1*s_mm_c4 + 1*s_mm_c5 + 1*s_mm_c6 + 1*s_mm_c7 + 1*s_mm_c8
+p_eval =~ -1*p_n1 + -1*p_n2 + ev_n3*p_n3 + -1*p_n4 + -1*p_n5 + -1*p_n6 + -1*p_n7 + -1*p_n8 + -1*p_mm_n1 + -1*p_mm_n2 + -1*p_mm_n3 + -1*p_mm_n4 + -1*p_mm_n5 + -1*p_mm_n6 + -1*p_mm_n7 + -1*p_mm_n8 + 1*p_e1 + 1*p_e2 + 1*p_e3 + 1*p_e4 + 1*p_e5 + 1*p_e6 + 1*p_e7 + 1*p_e8 + 1*p_mm_e1 + 1*p_mm_e2 + 1*p_mm_e3 + 1*p_mm_e4 + ev_em5*p_mm_e5 + 1*p_mm_e6 + 1*p_mm_e7 + 1*p_mm_e8 + 1*p_o1 + 1*p_o2 + 1*p_o3 + 1*p_o4 + 1*p_o5 + 1*p_o6 + 1*p_o7 + 1*p_o8 + 1*p_o9 + 1*p_o10 + ev_om1*p_mm_o1 + 1*p_mm_o2 + 1*p_mm_o3 + 1*p_mm_o4 + 1*p_mm_o5 + 1*p_mm_o6 + 1*p_mm_o7 + 1*p_mm_o8 + 1*p_a1 + 1*p_a2 + 1*p_a3 + 1*p_a4 + 1*p_a5 + 1*p_a6 + 1*p_a7 + 1*p_a8 + 1*p_a9 + 1*p_mm_a1 + 1*p_mm_a2 + 1*p_mm_a3 + 1*p_mm_a4 + 1*p_mm_a5 + 1*p_mm_a6 + 1*p_mm_a7 + 1*p_mm_a8 + 1*p_c1 + 1*p_c2 + 1*p_c3 + 1*p_c4 + 1*p_c5 + 1*p_c6 + 1*p_c7 + 1*p_c8 + 1*p_c9 + 1*p_mm_c1 + 1*p_mm_c2 + 1*p_mm_c3 + 1*p_mm_c4 + 1*p_mm_c5 + 1*p_mm_c6 + 1*p_mm_c7 + 1*p_mm_c8
+s_n_f1 =~ 1*s_n1 + 1*s_n6
+p_n_f1 =~ 1*p_n1 + 1*p_n6
+s_n_f2 =~ 1*s_n4 + 1*s_n8 + NA*s_n3 + NA*s_n2 + NA*s_mm_n2 + NA*s_mm_n5
+p_n_f2 =~ 1*p_n4 + 1*p_n8 + NA*p_n3 + NA*p_n2 + NA*p_mm_n2 + NA*p_mm_n5
+s_n_f3 =~ 1*s_n6 + 1*s_mm_n4 + NA*s_mm_n6
+p_n_f3 =~ 1*p_n6 + 1*p_mm_n4 + NA*p_mm_n6
+s_n_f4 =~ 1*s_mm_n1 + 1*s_mm_n3 + 1*s_mm_n8
+p_n_f4 =~ 1*p_mm_n1 + 1*p_mm_n3 + 1*p_mm_n8
+s_n_f5 =~ 1*s_mm_n6 + 1*s_mm_n7
+p_n_f5 =~ 1*p_mm_n6 + 1*p_mm_n7
+s_n_f6 =~ 1*s_n2 + 1*s_n7
+p_n_f6 =~ 1*p_n2 + 1*p_n7
+s_e_f1 =~ 1*s_e1 + 1*s_mm_e7
+p_e_f1 =~ 1*p_e1 + 1*p_mm_e7
+s_e_f2 =~ ef2e2*s_e2 + 1*s_e5 + 1*s_mm_e5
+p_e_f2 =~ ef2e2*p_e2 + 1*p_e5 + 1*p_mm_e5
+s_e_f3 =~ 1*s_mm_e1 + 1*s_mm_e6 + 1*s_e7
+p_e_f3 =~ 1*p_mm_e1 + 1*p_mm_e6 + 1*p_e7
+s_e_f4 =~ 1*s_e6 + 1*s_mm_e2
+p_e_f4 =~ 1*p_e6 + 1*p_mm_e2
+s_e_f5 =~ 1*s_e3 + NA*s_e4 + 1*s_mm_e3 + NA*s_c5
+p_e_f5 =~ 1*p_e3 + NA*p_e4 + 1*p_mm_e3 + NA*p_c5
+s_o_f1 =~ 1*s_o1 + 1*s_o5 + of1o4*s_o4 + of1o8*s_o8 + NA*s_o3
+p_o_f1 =~ 1*p_o1 + 1*p_o5 + of1o4*p_o4 + of1o8*p_o8 + NA*p_o3
+s_o_f2 =~ 1*s_o3 + 1*s_mm_o3 + 1*s_mm_o6 + 1*s_o10
+p_o_f2 =~ 1*p_o3 + 1*p_mm_o3 + 1*p_mm_o6 + 1*p_o10
+s_o_f3 =~ 1*s_mm_o2 + NA*s_mm_o4 + 1*s_mm_o7
+p_o_f3 =~ 1*p_mm_o2 + NA*p_mm_o4 + 1*p_mm_o7
+s_o_f4 =~ 1*s_o6 + 1*s_o9 + 1*s_o10
+p_o_f4 =~ 1*p_o6 + 1*p_o9 + 1*p_o10
+s_o_f5 =~ 1*s_mm_o1 + 1*s_mm_o3
+p_o_f5 =~ 1*p_mm_o1 + 1*p_mm_o3
+s_o_f6 =~ 1*s_o4 + 1*s_mm_o4
+p_o_f6 =~ 1*p_o4 + 1*p_mm_o4
+s_o_f7 =~ NA*s_o3 + 1*s_mm_o5 + 1*s_mm_o8
+p_o_f7 =~ NA*p_o3 + 1*p_mm_o5 + 1*p_mm_o8
+s_o_f8 =~ 1*s_mm_o7 + 1*s_mm_o8
+p_o_f8 =~ 1*p_mm_o7 + 1*p_mm_o8
+s_a_f1 =~ 1*s_mm_a1 + 1*s_mm_a4 + 1*s_mm_a6 + 1*s_mm_a7 + 1*s_mm_a8 + NA*s_a2 + af1_a4*s_a4 + af1_a7*s_a7
+p_a_f1 =~ 1*p_mm_a1 + 1*p_mm_a4 + 1*p_mm_a6 + 1*p_mm_a7 + 1*p_mm_a8 + NA*p_a2 + af1_a4*p_a4 + af1_a7*p_a7
+s_a_f2 =~ 1*s_mm_a3 + 1*s_mm_a5 + 1*s_a8 + 1*s_a3
+p_a_f2 =~ 1*p_mm_a3 + 1*p_mm_a5 + 1*p_a8 + 1*p_a3
+s_a_f3 =~ 1*s_mm_a6 + 1*s_mm_a7
+p_a_f3 =~ 1*p_mm_a6 + 1*p_mm_a7
+s_a_f4 =~ 1*s_a1 + 1*s_a4 + NA*s_a5
+p_a_f4 =~ 1*p_a1 + 1*p_a4 + NA*p_a5
+s_a_f5 =~ 1*s_a8 + 1*s_a6
+p_a_f5 =~ 1*p_a8 + 1*p_a6
+s_a_f6 =~ 1*s_a9 + 1*s_mm_a2
+p_a_f6 =~ 1*p_a9 + 1*p_mm_a2
+s_a_f7 =~ 1*s_a6 + 1*s_mm_a1
+p_a_f7 =~ 1*p_a6 + 1*p_mm_a1
+s_a_f8 =~ 1*s_mm_a1 + 1*s_mm_a8
+p_a_f8 =~ 1*p_mm_a1 + 1*p_mm_a8
+p_a_f9 =~ 1*p_mm_a6 + 1*p_mm_a8
+s_a_f10 =~ 1*s_a8 + 1*s_mm_a5
+p_a_f10 =~ 1*p_a8 + 1*p_mm_a5
+s_c_f1 =~ NA*s_c4 + NA*s_c2 + 1*s_mm_c2 + 1*s_mm_c5 + NA*s_mm_c7 + NA*s_mm_c8
+p_c_f1 =~ NA*p_c4 + NA*p_c2 + 1*p_mm_c2 + 1*p_mm_c5 + NA*p_mm_c7 + NA*p_mm_c8
+s_c_f3 =~ 1*s_mm_c3 + 1*s_mm_c4 + 1*s_c7
+p_c_f3 =~ 1*p_mm_c3 + 1*p_mm_c4 + 1*p_c7
+s_c_f4 =~ 1*s_mm_c1 + 1*s_c2
+p_c_f4 =~ 1*p_mm_c1 + 1*p_c2
+s_c_f5 =~ 1*s_c6 + 1*s_c8
+p_c_f5 =~ 1*p_c6 + 1*p_c8
+s_ac_f1 =~ 1*s_a7 + 1*s_c7
+p_ac_f1 =~ 1*p_a7 + 1*p_c7
+i_n1 =~ 1*s_n1 + 1*p_n1
+i_n2 =~ 1*s_n2 + 1*p_n2
+i_n4 =~ 1*s_n4 + 1*p_n4
+i_n8 =~ 1*s_n8 + 1*p_n8
+i_mn5 =~ 1*s_mm_n5 + 1*p_mm_n5
+i_e6 =~ 1*s_e6 + 1*p_e6
+i_o3 =~ 1*s_o3 + 1*p_o3
+i_o7 =~ 1*s_o7 + 1*p_o7
+i_o10 =~ 1*s_o10 + 1*p_o10
+i_a1 =~ 1*s_a1 + 1*p_a1
+i_a3 =~ 1*s_a3 + 1*p_a3
+i_a5 =~ 1*s_a5 + 1*p_a5
+i_ma8 =~ 1*s_mm_a8 + 1*p_mm_a8
+i_c5 =~ 1*s_c5 + 1*p_c5
+i_c9 =~ 1*s_c9 + 1*p_c9
+i_mc7 =~ 1*s_mm_c7 + 1*p_mm_c7
+n =~ 1*s_n1 + lnsn2*s_n2 + 1*s_n3 + 1*s_n4 + 1*s_n5 + 1*s_n6 + 1*s_n7 + 1*s_n8 + lnsmn1*s_mm_n1 + lnsmn2*s_mm_n2 + lnsmn3*s_mm_n3 + 1*s_mm_n4 + 1*s_mm_n5 + 1*s_mm_n6 + 1*s_mm_n7 + lnsmn8*s_mm_n8 + 1*p_n1 + lnpn2*p_n2 + 1*p_n3 + 1*p_n4 + 1*p_n5 + 1*p_n6 + 1*p_n7 + 1*p_n8 + lnpmn1*p_mm_n1 + lnpmn2*p_mm_n2 + lnpmn3*p_mm_n3 + 1*p_mm_n4 + 1*p_mm_n5 + 1*p_mm_n6 + 1*p_mm_n7 + lnpmn8*p_mm_n8 + ne1*s_e1 + ne1*p_e1 + ne2*s_e2 + ne2*p_e2 + ne3*s_e3 + ne3*p_e3 + ne5*s_e5 + ne5*p_e5 + nme5*s_mm_e5 + nme5*p_mm_e5 + nme7*s_mm_e7 + nme7*p_mm_e7 + sno1*s_o1 + pno1*p_o1 + sno3*s_o3 + pno3*p_o3 + sno5*s_o5 + pno5*p_o5 + no6*s_o6 + no6*p_o6 + no7*s_o7 + no7*p_o7 + sno8*s_o8 + pno8*p_o8 + na1*s_a1 + na1*p_a1 + na2*s_a2 + na2*p_a2 + na3*s_a3 + na3*p_a3 + na4*s_a4 + na4*p_a4 + na8*s_a8 + na8*p_a8 + nma3*s_mm_a3 + nma3*p_mm_a3 + nma5*s_mm_a5 + nma5*p_mm_a5 + nma6*s_mm_a6 + nma6*p_mm_a6 + nma8*s_mm_a8 + nma8*p_mm_a8 + nc1*s_c1 + nc1*p_c1 + nc9*s_c9 + nc9*p_c9
+e =~ 1*s_e1 + lese2*s_e2 + lese3*s_e3 + 1*s_e4 + lese5*s_e5 + lese6*s_e6 + lese7*s_e7 + lese8*s_e8 + lesme1*s_mm_e1 + 1*s_mm_e2 + lesme3*s_mm_e3 + lesme4*s_mm_e4 + lesme5*s_mm_e5 + lesme6*s_mm_e6 + 1*s_mm_e7 + 1*s_mm_e8 + 1*p_e1 + lepe2*p_e2 + lepe3*p_e3 + 1*p_e4 + lepe5*p_e5 + lepe6*p_e6 + lepe7*p_e7 + lepe8*p_e8 + lepme1*p_mm_e1 + 1*p_mm_e2 + lepme3*p_mm_e3 + lepme4*p_mm_e4 + lepme5*p_mm_e5 + lepme6*p_mm_e6 + 1*p_mm_e7 + 1*p_mm_e8 + en1*s_n1 + en1*p_n1 + emn5*s_mm_n5 + emn5*p_mm_n5 + emn6*s_mm_n6 + emn6*p_mm_n6 + eo1*s_o1 + eo1*p_o1 + eo4*s_o4 + eo4*p_o4 + eo7*s_o7 + eo7*p_o7 + ea1*s_a1 + ea1*p_a1 + ea2*s_a2 + ea2*p_a2 + ea3*s_a3 + ea3*p_a3 + ea5*s_a5 + ea5*p_a5 + ea6*s_a6 + ea6*p_a6 + ea8*s_a8 + ea8*p_a8 + ema1*s_mm_a1 + ema1*p_mm_a1 + ema3*s_mm_a3 + ema3*p_mm_a3 + ema5*s_mm_a5 + ema5*p_mm_a5 + ema6*s_mm_a6 + ema6*p_mm_a6 + ema7*s_mm_a7 + ema7*p_mm_a7 + ema8*s_mm_a8 + ema8*p_mm_a8 + sec5*s_c5 + pec5*p_c5 + sec8*s_c8 + pec8*p_c8 + emc6*s_mm_c6 + emc6*p_mm_c6
+o =~ loso1*s_o1 + 1*s_o2 + loso3*s_o3 + 1*s_o4 + 1*s_o5 + 1*s_o6 + 1*s_o7 + 1*s_o8 + 1*s_o9 + 1*s_o10 + 1*s_mm_o1 + 1*s_mm_o2 + 1*s_mm_o3 + 1*s_mm_o4 + losmo5*s_mm_o5 + 1*s_mm_o6 + 1*s_mm_o7 + losmo8*s_mm_o8 + lopo1*p_o1 + 1*p_o2 + lopo3*p_o3 + 1*p_o4 + 1*p_o5 + 1*p_o6 + 1*p_o7 + 1*p_o8 + 1*p_o9 + 1*p_o10 + 1*p_mm_o1 + 1*p_mm_o2 + 1*p_mm_o3 + 1*p_mm_o4 + lopmo5*p_mm_o5 + 1*p_mm_o6 + 1*p_mm_o7 + lopmo8*p_mm_o8 + oe4*s_e4 + oe4*p_e4 + oa5*s_a5 + oa5*p_a5 + oma7*s_mm_a7 + oma7*p_mm_a7 + soc6*s_c6 + poc6*p_c6
+a =~ lsa1*s_a1 + 1*s_a2 + lsa3*s_a3 + lsa4*s_a4 + lasa5*s_a5 + lasa6*s_a6 + lasa7*s_a7 + lasa8*s_a8 + 1*s_a9 + lpa1*p_a1 + 1*p_a2 + lpa3*p_a3 + lpa4*p_a4 + lapa5*p_a5 + lapa6*p_a6 + lapa7*p_a7 + lapa8*p_a8 + 1*p_a9 + lsm1*s_mm_a1 + 1*s_mm_a2 + lsm3*s_mm_a3 + lsm4*s_mm_a4 + lsm5*s_mm_a5 + lsm6*s_mm_a6 + lsm7*s_mm_a7 + lsm8*s_mm_a8 + lpm1*p_mm_a1 + 1*p_mm_a2 + lpm3*p_mm_a3 + lpm4*p_mm_a4 + lpm5*p_mm_a5 + lpm6*p_mm_a6 + lpm7*p_mm_a7 + lpm8*p_mm_a8 + an1*s_n1 + an1*p_n1 + san3*s_n3 + pan3*p_n3 + an4*s_n4 + an4*p_n4 + an6*s_n6 + an6*p_n6 + an7*s_n7 + an7*p_n7 + an8*s_n8 + an8*p_n8 + amn4*s_mm_n4 + amn4*p_mm_n4 + samn5*s_mm_n5 + pamn5*p_mm_n5 + amn6*s_mm_n6 + amn6*p_mm_n6 + amn7*s_mm_n7 + amn7*p_mm_n7 + ae6*s_e6 + ae6*p_e6 + ae8*s_e8 + ae8*p_e8 + ame1*s_mm_e1 + ame1*p_mm_e1 + ame2*s_mm_e2 + ame2*p_mm_e2 + ame5*s_mm_e5 + ame5*p_mm_e5 + ame8*s_mm_e8 + ame8*p_mm_e8 + sao1*s_o1 + pao1*p_o1 + ao3*s_o3 + ao3*p_o3 + ao5*s_o5 + ao5*p_o5 + ao6*s_o6 + ao6*p_o6 + ao7*s_o7 + ao7*p_o7 + sao8*s_o8 + pao8*p_o8 + ao9*s_o9 + ao9*p_o9 + amo1*s_mm_o1 + amo1*p_mm_o1 + amo3*s_mm_o3 + amo3*p_mm_o3 + amo5*s_mm_o5 + amo5*p_mm_o5 + ac9*s_c9 + ac9*p_c9 + amc7*s_mm_c7 + amc7*p_mm_c7 + amc8*s_mm_c8 + amc8*p_mm_c8
+c =~ 1*s_c1 + lcsc2*s_c2 + lcsc3*s_c3 + 1*s_c4 + lcsc5*s_c5 + lcsc6*s_c6 + 1*s_c7 + 1*s_c8 + 1*s_c9 + lcsmc1*s_mm_c1 + 1*s_mm_c2 + lcsmc3*s_mm_c3 + lcsmc4*s_mm_c4 + 1*s_mm_c5 + lcsmc6*s_mm_c6 + 1*s_mm_c7 + 1*s_mm_c8 + 1*p_c1 + lcpc2*p_c2 + lcpc3*p_c3 + 1*p_c4 + lcpc5*p_c5 + lcpc6*p_c6 + 1*p_c7 + 1*p_c8 + 1*p_c9 + lcpmc6*p_mm_c6 + lcpmc1*p_mm_c1 + 1*p_mm_c2 + lcpmc3*p_mm_c3 + lcpmc4*p_mm_c4 + 1*p_mm_c5 + 1*p_mm_c7 + 1*p_mm_c8 + cn1*s_n1 + cn1*p_n1 + ce2*s_e2 + ce2*p_e2 + cme4*s_mm_e4 + cme4*p_mm_e4 + co2*s_o2 + co2*p_o2 + sco4*s_o4 + pco4*p_o4 + co6*s_o6 + co6*p_o6 + co7*s_o7 + co7*p_o7 + co8*s_o8 + co8*p_o8 + co9*s_o9 + co9*p_o9 + co10*s_o10 + co10*p_o10 + cmo1*s_mm_o1 + cmo1*p_mm_o1 + cmo4*s_mm_o4 + cmo4*p_mm_o4 + ca1*s_a1 + ca1*p_a1 + ca4*s_a4 + ca4*p_a4 + ca9*s_a9 + ca9*p_a9 + cma3*s_mm_a3 + cma3*p_mm_a3
+s_n =~ 1*s_n1 + 1*s_n2 + rln3*s_n3 + 1*s_n4 + rln5*s_n5 + 1*s_n6 + 1*s_n7 + 1*s_n8 + 1*s_mm_n1 + 1*s_mm_n2 + 1*s_mm_n3 + 1*s_mm_n4 + rlmn5*s_mm_n5 + 1*s_mm_n6 + 1*s_mm_n7 + 1*s_mm_n8 + NA*s_e8 + NA*s_mm_e8 + NA*s_a1 + NA*s_a6 + NA*s_a8 + NA*s_mm_a4 + NA*s_mm_a7 + NA*s_mm_c6
+p_n =~ 1*p_n1 + 1*p_n2 + rln3*p_n3 + 1*p_n4 + rln5*p_n5 + 1*p_n6 + 1*p_n7 + 1*p_n8 + 1*p_mm_n1 + 1*p_mm_n2 + 1*p_mm_n3 + 1*p_mm_n4 + rlmn5*p_mm_n5 + 1*p_mm_n6 + 1*p_mm_n7 + 1*p_mm_n8 + NA*p_e8 + NA*p_mm_e8 + NA*p_a1 + NA*p_a6 + NA*p_a8 + NA*p_mm_a4 + NA*p_mm_a7 + NA*p_mm_c6
+s_e =~ 1*s_e1 + rle2*s_e2 + rle3*s_e3 + rle4*s_e4 + rle5*s_e5 + rle6*s_e6 + 1*s_e7 + rls8*s_e8 + 1*s_mm_e1 + 1*s_mm_e2 + rlme3*s_mm_e3 + rlme4*s_mm_e4 + rlme5*s_mm_e5 + 1*s_mm_e6 + 1*s_mm_e7 + 1*s_mm_e8
+p_e =~ 1*p_e1 + rle2*p_e2 + rle3*p_e3 + rle4*p_e4 + rle5*p_e5 + rle6*p_e6 + 1*p_e7 + rls8*p_e8 + 1*p_mm_e1 + 1*p_mm_e2 + rlme3*p_mm_e3 + rlme4*p_mm_e4 + rlme5*p_mm_e5 + 1*p_mm_e6 + 1*p_mm_e7 + 1*p_mm_e8
+s_o =~ 1*s_o1 + 1*s_o2 + 1*s_o3 + 1*s_o4 + 1*s_o5 + 1*s_o6 + 1*s_o7 + 1*s_o8 + 1*s_o9 + 1*s_o10 + 1*s_mm_o1 + 1*s_mm_o2 + 1*s_mm_o3 + 1*s_mm_o4 + 1*s_mm_o5 + 1*s_mm_o6 + 1*s_mm_o7 + 1*s_mm_o8
+p_o =~ 1*p_o1 + 1*p_o2 + 1*p_o3 + 1*p_o4 + 1*p_o5 + 1*p_o6 + 1*p_o7 + 1*p_o8 + 1*p_o9 + 1*p_o10 + 1*p_mm_o1 + 1*p_mm_o2 + 1*p_mm_o3 + 1*p_mm_o4 + 1*p_mm_o5 + 1*p_mm_o6 + 1*p_mm_o7 + 1*p_mm_o8
+s_a =~ 1*s_a1 + 1*s_a2 + 1*s_a3 + 1*s_a4 + 1*s_a5 + 1*s_a6 + NA*s_a7 + 1*s_a8 + 1*s_a9 + 1*s_mm_a1 + 1*s_mm_a2 + 1*s_mm_a3 + 1*s_mm_a4 + 1*s_mm_a5 + 1*s_mm_a6 + 1*s_mm_a7 + 1*s_mm_a8 + NA*s_e3 + NA*s_e4 + NA*s_mm_e3
+p_a =~ 1*p_a1 + 1*p_a2 + 1*p_a3 + 1*p_a4 + 1*p_a5 + 1*p_a6 + NA*p_a7 + 1*p_a8 + 1*p_a9 + 1*p_mm_a1 + 1*p_mm_a2 + 1*p_mm_a3 + 1*p_mm_a4 + 1*p_mm_a5 + 1*p_mm_a6 + 1*p_mm_a7 + 1*p_mm_a8 + NA*p_e3 + NA*p_e4 + NA*p_mm_e3
+s_c =~ 1*s_c1 + 1*s_c2 + NA*s_c3 + 1*s_c4 + 1*s_c5 + 1*s_c6 + 1*s_c7 + 1*s_c8 + 1*s_c9 + 1*s_mm_c1 + 1*s_mm_c2 + 1*s_mm_c3 + 1*s_mm_c4 + 1*s_mm_c5 + NA*s_mm_c6 + 1*s_mm_c7 + 1*s_mm_c8
+p_c =~ 1*p_c1 + 1*p_c2 + NA*p_c3 + 1*p_c4 + 1*p_c5 + 1*p_c6 + 1*p_c7 + 1*p_c8 + 1*p_c9 + 1*p_mm_c1 + 1*p_mm_c2 + 1*p_mm_c3 + 1*p_mm_c4 + 1*p_mm_c5 + NA*p_mm_c6 + 1*p_mm_c7 + 1*p_mm_c8
+
+# Explicit variance and covariance parameters; all unspecified covariances are zero.
+p_n_f2 ~~ NA*s_n_f2
+p_n_f3 ~~ NA*s_n_f3
+p_e_f1 ~~ NA*s_e_f1
+p_e_f3 ~~ NA*s_e_f3
+p_e_f5 ~~ NA*s_e_f5
+p_o_f1 ~~ NA*s_o_f1
+p_o_f2 ~~ NA*s_o_f2
+p_o_f3 ~~ NA*s_o_f3
+p_o_f4 ~~ NA*s_o_f4
+p_o_f7 ~~ NA*s_o_f7
+p_c_f1 ~~ NA*s_c_f1
+p_c_f4 ~~ NA*s_c_f4
+s_mm_a7 ~~ NA*s_mm_o8
+p_mm_a7 ~~ NA*p_mm_o8
+p_mm_c3 ~~ NA*p_mm_e3
+s_e_f1 ~~ NA*s_e_f2
+p_e_f1 ~~ NA*p_e_f2
+s_e_f2 ~~ NA*s_e_f3
+p_e_f2 ~~ NA*p_e_f3
+s_o_f1 ~~ NA*s_o_f3
+p_o_f1 ~~ NA*p_o_f3
+p_o_f3 ~~ NA*s_o_f1
+p_o_f1 ~~ NA*s_o_f3
+s_o_f2 ~~ NA*s_o_f7
+p_o_f2 ~~ NA*p_o_f7
+p_o_f7 ~~ NA*s_o_f2
+p_o_f2 ~~ NA*s_o_f7
+s_c_f1 ~~ NA*s_c_f3
+p_c_f1 ~~ NA*p_c_f3
+p_c_f3 ~~ NA*s_c_f1
+s_a ~~ NA*s_n
+s_c ~~ NA*s_n
+s_e ~~ NA*s_o
+s_a ~~ NA*s_c
+p_a ~~ NA*p_n
+p_c ~~ NA*p_n
+p_e ~~ NA*p_o
+p_a ~~ NA*p_c
+n ~~ vn*n
+e ~~ ve*e
+o ~~ vo*o
+a ~~ va*a
+c ~~ vc*c
+s_rset ~~ NA*s_rset
+p_rset ~~ NA*p_rset
+s_eval ~~ NA*s_eval
+p_eval ~~ NA*p_eval
+s_n_f1 ~~ NA*s_n_f1
+p_n_f1 ~~ NA*p_n_f1
+s_n_f2 ~~ NA*s_n_f2
+p_n_f2 ~~ NA*p_n_f2
+s_n_f3 ~~ NA*s_n_f3
+p_n_f3 ~~ NA*p_n_f3
+s_n_f4 ~~ NA*s_n_f4
+p_n_f4 ~~ NA*p_n_f4
+s_n_f5 ~~ NA*s_n_f5
+p_n_f5 ~~ NA*p_n_f5
+s_n_f6 ~~ NA*s_n_f6
+p_n_f6 ~~ NA*p_n_f6
+s_e_f1 ~~ NA*s_e_f1
+p_e_f1 ~~ NA*p_e_f1
+s_e_f2 ~~ NA*s_e_f2
+p_e_f2 ~~ NA*p_e_f2
+s_e_f3 ~~ NA*s_e_f3
+p_e_f3 ~~ NA*p_e_f3
+s_e_f4 ~~ NA*s_e_f4
+p_e_f4 ~~ NA*p_e_f4
+s_e_f5 ~~ NA*s_e_f5
+p_e_f5 ~~ NA*p_e_f5
+s_o_f1 ~~ NA*s_o_f1
+p_o_f1 ~~ NA*p_o_f1
+s_o_f2 ~~ NA*s_o_f2
+p_o_f2 ~~ NA*p_o_f2
+s_o_f3 ~~ NA*s_o_f3
+p_o_f3 ~~ NA*p_o_f3
+s_o_f4 ~~ NA*s_o_f4
+p_o_f4 ~~ NA*p_o_f4
+s_o_f5 ~~ NA*s_o_f5
+p_o_f5 ~~ NA*p_o_f5
+s_o_f6 ~~ NA*s_o_f6
+p_o_f6 ~~ NA*p_o_f6
+s_o_f7 ~~ NA*s_o_f7
+p_o_f7 ~~ NA*p_o_f7
+s_o_f8 ~~ NA*s_o_f8
+p_o_f8 ~~ NA*p_o_f8
+s_a_f1 ~~ NA*s_a_f1
+p_a_f1 ~~ NA*p_a_f1
+s_a_f2 ~~ NA*s_a_f2
+p_a_f2 ~~ NA*p_a_f2
+s_a_f3 ~~ NA*s_a_f3
+p_a_f3 ~~ NA*p_a_f3
+s_a_f4 ~~ NA*s_a_f4
+p_a_f4 ~~ NA*p_a_f4
+s_a_f5 ~~ NA*s_a_f5
+p_a_f5 ~~ NA*p_a_f5
+s_a_f6 ~~ NA*s_a_f6
+p_a_f6 ~~ NA*p_a_f6
+s_a_f7 ~~ NA*s_a_f7
+p_a_f7 ~~ NA*p_a_f7
+s_a_f8 ~~ NA*s_a_f8
+p_a_f8 ~~ NA*p_a_f8
+p_a_f9 ~~ NA*p_a_f9
+s_a_f10 ~~ NA*s_a_f10
+p_a_f10 ~~ NA*p_a_f10
+s_c_f1 ~~ NA*s_c_f1
+p_c_f1 ~~ NA*p_c_f1
+s_c_f3 ~~ NA*s_c_f3
+p_c_f3 ~~ NA*p_c_f3
+s_c_f4 ~~ NA*s_c_f4
+p_c_f4 ~~ NA*p_c_f4
+s_c_f5 ~~ NA*s_c_f5
+p_c_f5 ~~ NA*p_c_f5
+s_ac_f1 ~~ NA*s_ac_f1
+p_ac_f1 ~~ NA*p_ac_f1
+i_n1 ~~ NA*i_n1
+i_n2 ~~ NA*i_n2
+i_n4 ~~ NA*i_n4
+i_n8 ~~ NA*i_n8
+i_mn5 ~~ NA*i_mn5
+i_e6 ~~ NA*i_e6
+i_o3 ~~ NA*i_o3
+i_o7 ~~ NA*i_o7
+i_o10 ~~ NA*i_o10
+i_a1 ~~ NA*i_a1
+i_a3 ~~ NA*i_a3
+i_a5 ~~ NA*i_a5
+i_ma8 ~~ NA*i_ma8
+i_c5 ~~ NA*i_c5
+i_c9 ~~ NA*i_c9
+i_mc7 ~~ NA*i_mc7
+s_n ~~ NA*s_n
+p_n ~~ NA*p_n
+s_e ~~ NA*s_e
+p_e ~~ NA*p_e
+s_o ~~ NA*s_o
+p_o ~~ NA*p_o
+s_a ~~ NA*s_a
+p_a ~~ NA*p_a
+s_c ~~ NA*s_c
+p_c ~~ NA*p_c
+s_n1 ~~ NA*s_n1
+s_n2 ~~ NA*s_n2
+s_n3 ~~ NA*s_n3
+s_n4 ~~ NA*s_n4
+s_n5 ~~ NA*s_n5
+s_n6 ~~ NA*s_n6
+s_n7 ~~ NA*s_n7
+s_n8 ~~ NA*s_n8
+s_mm_n1 ~~ NA*s_mm_n1
+s_mm_n2 ~~ NA*s_mm_n2
+s_mm_n3 ~~ NA*s_mm_n3
+s_mm_n4 ~~ NA*s_mm_n4
+s_mm_n5 ~~ NA*s_mm_n5
+s_mm_n6 ~~ NA*s_mm_n6
+s_mm_n7 ~~ NA*s_mm_n7
+s_mm_n8 ~~ NA*s_mm_n8
+s_e1 ~~ NA*s_e1
+s_e2 ~~ NA*s_e2
+s_e3 ~~ NA*s_e3
+s_e4 ~~ NA*s_e4
+s_e5 ~~ NA*s_e5
+s_e6 ~~ NA*s_e6
+s_e7 ~~ NA*s_e7
+s_e8 ~~ NA*s_e8
+s_mm_e1 ~~ NA*s_mm_e1
+s_mm_e2 ~~ NA*s_mm_e2
+s_mm_e3 ~~ NA*s_mm_e3
+s_mm_e4 ~~ NA*s_mm_e4
+s_mm_e5 ~~ NA*s_mm_e5
+s_mm_e6 ~~ NA*s_mm_e6
+s_mm_e7 ~~ NA*s_mm_e7
+s_mm_e8 ~~ NA*s_mm_e8
+s_o1 ~~ NA*s_o1
+s_o2 ~~ NA*s_o2
+s_o3 ~~ NA*s_o3
+s_o4 ~~ NA*s_o4
+s_o5 ~~ NA*s_o5
+s_o6 ~~ NA*s_o6
+s_o7 ~~ NA*s_o7
+s_o8 ~~ NA*s_o8
+s_o9 ~~ NA*s_o9
+s_o10 ~~ NA*s_o10
+s_mm_o1 ~~ NA*s_mm_o1
+s_mm_o2 ~~ NA*s_mm_o2
+s_mm_o3 ~~ NA*s_mm_o3
+s_mm_o4 ~~ NA*s_mm_o4
+s_mm_o5 ~~ NA*s_mm_o5
+s_mm_o6 ~~ NA*s_mm_o6
+s_mm_o7 ~~ NA*s_mm_o7
+s_mm_o8 ~~ NA*s_mm_o8
+s_a1 ~~ NA*s_a1
+s_a2 ~~ NA*s_a2
+s_a3 ~~ NA*s_a3
+s_a4 ~~ NA*s_a4
+s_a5 ~~ NA*s_a5
+s_a6 ~~ NA*s_a6
+s_a7 ~~ NA*s_a7
+s_a8 ~~ NA*s_a8
+s_a9 ~~ NA*s_a9
+s_mm_a1 ~~ NA*s_mm_a1
+s_mm_a2 ~~ NA*s_mm_a2
+s_mm_a3 ~~ NA*s_mm_a3
+s_mm_a4 ~~ NA*s_mm_a4
+s_mm_a5 ~~ NA*s_mm_a5
+s_mm_a6 ~~ NA*s_mm_a6
+s_mm_a7 ~~ NA*s_mm_a7
+s_mm_a8 ~~ NA*s_mm_a8
+s_c1 ~~ NA*s_c1
+s_c2 ~~ NA*s_c2
+s_c3 ~~ NA*s_c3
+s_c4 ~~ NA*s_c4
+s_c5 ~~ NA*s_c5
+s_c6 ~~ NA*s_c6
+s_c7 ~~ NA*s_c7
+s_c8 ~~ NA*s_c8
+s_c9 ~~ NA*s_c9
+s_mm_c1 ~~ NA*s_mm_c1
+s_mm_c2 ~~ NA*s_mm_c2
+s_mm_c3 ~~ NA*s_mm_c3
+s_mm_c4 ~~ NA*s_mm_c4
+s_mm_c5 ~~ NA*s_mm_c5
+s_mm_c6 ~~ NA*s_mm_c6
+s_mm_c7 ~~ NA*s_mm_c7
+s_mm_c8 ~~ NA*s_mm_c8
+p_n1 ~~ NA*p_n1
+p_n2 ~~ NA*p_n2
+p_n3 ~~ NA*p_n3
+p_n4 ~~ NA*p_n4
+p_n5 ~~ NA*p_n5
+p_n6 ~~ NA*p_n6
+p_n7 ~~ NA*p_n7
+p_n8 ~~ NA*p_n8
+p_mm_n1 ~~ NA*p_mm_n1
+p_mm_n2 ~~ NA*p_mm_n2
+p_mm_n3 ~~ NA*p_mm_n3
+p_mm_n4 ~~ NA*p_mm_n4
+p_mm_n5 ~~ NA*p_mm_n5
+p_mm_n6 ~~ NA*p_mm_n6
+p_mm_n7 ~~ NA*p_mm_n7
+p_mm_n8 ~~ NA*p_mm_n8
+p_e1 ~~ NA*p_e1
+p_e2 ~~ NA*p_e2
+p_e3 ~~ NA*p_e3
+p_e4 ~~ NA*p_e4
+p_e5 ~~ NA*p_e5
+p_e6 ~~ NA*p_e6
+p_e7 ~~ NA*p_e7
+p_e8 ~~ NA*p_e8
+p_mm_e1 ~~ NA*p_mm_e1
+p_mm_e2 ~~ NA*p_mm_e2
+p_mm_e3 ~~ NA*p_mm_e3
+p_mm_e4 ~~ NA*p_mm_e4
+p_mm_e5 ~~ NA*p_mm_e5
+p_mm_e6 ~~ NA*p_mm_e6
+p_mm_e7 ~~ NA*p_mm_e7
+p_mm_e8 ~~ NA*p_mm_e8
+p_o1 ~~ NA*p_o1
+p_o2 ~~ NA*p_o2
+p_o3 ~~ NA*p_o3
+p_o4 ~~ NA*p_o4
+p_o5 ~~ NA*p_o5
+p_o6 ~~ NA*p_o6
+p_o7 ~~ NA*p_o7
+p_o8 ~~ NA*p_o8
+p_o9 ~~ NA*p_o9
+p_o10 ~~ NA*p_o10
+p_mm_o1 ~~ NA*p_mm_o1
+p_mm_o2 ~~ NA*p_mm_o2
+p_mm_o3 ~~ NA*p_mm_o3
+p_mm_o4 ~~ NA*p_mm_o4
+p_mm_o5 ~~ NA*p_mm_o5
+p_mm_o6 ~~ NA*p_mm_o6
+p_mm_o7 ~~ NA*p_mm_o7
+p_mm_o8 ~~ NA*p_mm_o8
+p_a1 ~~ NA*p_a1
+p_a2 ~~ NA*p_a2
+p_a3 ~~ NA*p_a3
+p_a4 ~~ NA*p_a4
+p_a5 ~~ NA*p_a5
+p_a6 ~~ NA*p_a6
+p_a7 ~~ NA*p_a7
+p_a8 ~~ NA*p_a8
+p_a9 ~~ NA*p_a9
+p_mm_a1 ~~ NA*p_mm_a1
+p_mm_a2 ~~ NA*p_mm_a2
+p_mm_a3 ~~ NA*p_mm_a3
+p_mm_a4 ~~ NA*p_mm_a4
+p_mm_a5 ~~ NA*p_mm_a5
+p_mm_a6 ~~ NA*p_mm_a6
+p_mm_a7 ~~ NA*p_mm_a7
+p_mm_a8 ~~ NA*p_mm_a8
+p_c1 ~~ NA*p_c1
+p_c2 ~~ NA*p_c2
+p_c3 ~~ NA*p_c3
+p_c4 ~~ NA*p_c4
+p_c5 ~~ NA*p_c5
+p_c6 ~~ NA*p_c6
+p_c7 ~~ NA*p_c7
+p_c8 ~~ NA*p_c8
+p_c9 ~~ NA*p_c9
+p_mm_c1 ~~ NA*p_mm_c1
+p_mm_c2 ~~ NA*p_mm_c2
+p_mm_c3 ~~ NA*p_mm_c3
+p_mm_c4 ~~ NA*p_mm_c4
+p_mm_c5 ~~ NA*p_mm_c5
+p_mm_c6 ~~ NA*p_mm_c6
+p_mm_c7 ~~ NA*p_mm_c7
+p_mm_c8 ~~ NA*p_mm_c8
+
+# Observed intercepts are freely estimated; latent means are fixed at zero.
+s_n1 ~ 1
+s_n2 ~ 1
+s_n3 ~ 1
+s_n4 ~ 1
+s_n5 ~ 1
+s_n6 ~ 1
+s_n7 ~ 1
+s_n8 ~ 1
+s_mm_n1 ~ 1
+s_mm_n2 ~ 1
+s_mm_n3 ~ 1
+s_mm_n4 ~ 1
+s_mm_n5 ~ 1
+s_mm_n6 ~ 1
+s_mm_n7 ~ 1
+s_mm_n8 ~ 1
+s_e1 ~ 1
+s_e2 ~ 1
+s_e3 ~ 1
+s_e4 ~ 1
+s_e5 ~ 1
+s_e6 ~ 1
+s_e7 ~ 1
+s_e8 ~ 1
+s_mm_e1 ~ 1
+s_mm_e2 ~ 1
+s_mm_e3 ~ 1
+s_mm_e4 ~ 1
+s_mm_e5 ~ 1
+s_mm_e6 ~ 1
+s_mm_e7 ~ 1
+s_mm_e8 ~ 1
+s_o1 ~ 1
+s_o2 ~ 1
+s_o3 ~ 1
+s_o4 ~ 1
+s_o5 ~ 1
+s_o6 ~ 1
+s_o7 ~ 1
+s_o8 ~ 1
+s_o9 ~ 1
+s_o10 ~ 1
+s_mm_o1 ~ 1
+s_mm_o2 ~ 1
+s_mm_o3 ~ 1
+s_mm_o4 ~ 1
+s_mm_o5 ~ 1
+s_mm_o6 ~ 1
+s_mm_o7 ~ 1
+s_mm_o8 ~ 1
+s_a1 ~ 1
+s_a2 ~ 1
+s_a3 ~ 1
+s_a4 ~ 1
+s_a5 ~ 1
+s_a6 ~ 1
+s_a7 ~ 1
+s_a8 ~ 1
+s_a9 ~ 1
+s_mm_a1 ~ 1
+s_mm_a2 ~ 1
+s_mm_a3 ~ 1
+s_mm_a4 ~ 1
+s_mm_a5 ~ 1
+s_mm_a6 ~ 1
+s_mm_a7 ~ 1
+s_mm_a8 ~ 1
+s_c1 ~ 1
+s_c2 ~ 1
+s_c3 ~ 1
+s_c4 ~ 1
+s_c5 ~ 1
+s_c6 ~ 1
+s_c7 ~ 1
+s_c8 ~ 1
+s_c9 ~ 1
+s_mm_c1 ~ 1
+s_mm_c2 ~ 1
+s_mm_c3 ~ 1
+s_mm_c4 ~ 1
+s_mm_c5 ~ 1
+s_mm_c6 ~ 1
+s_mm_c7 ~ 1
+s_mm_c8 ~ 1
+p_n1 ~ 1
+p_n2 ~ 1
+p_n3 ~ 1
+p_n4 ~ 1
+p_n5 ~ 1
+p_n6 ~ 1
+p_n7 ~ 1
+p_n8 ~ 1
+p_mm_n1 ~ 1
+p_mm_n2 ~ 1
+p_mm_n3 ~ 1
+p_mm_n4 ~ 1
+p_mm_n5 ~ 1
+p_mm_n6 ~ 1
+p_mm_n7 ~ 1
+p_mm_n8 ~ 1
+p_e1 ~ 1
+p_e2 ~ 1
+p_e3 ~ 1
+p_e4 ~ 1
+p_e5 ~ 1
+p_e6 ~ 1
+p_e7 ~ 1
+p_e8 ~ 1
+p_mm_e1 ~ 1
+p_mm_e2 ~ 1
+p_mm_e3 ~ 1
+p_mm_e4 ~ 1
+p_mm_e5 ~ 1
+p_mm_e6 ~ 1
+p_mm_e7 ~ 1
+p_mm_e8 ~ 1
+p_o1 ~ 1
+p_o2 ~ 1
+p_o3 ~ 1
+p_o4 ~ 1
+p_o5 ~ 1
+p_o6 ~ 1
+p_o7 ~ 1
+p_o8 ~ 1
+p_o9 ~ 1
+p_o10 ~ 1
+p_mm_o1 ~ 1
+p_mm_o2 ~ 1
+p_mm_o3 ~ 1
+p_mm_o4 ~ 1
+p_mm_o5 ~ 1
+p_mm_o6 ~ 1
+p_mm_o7 ~ 1
+p_mm_o8 ~ 1
+p_a1 ~ 1
+p_a2 ~ 1
+p_a3 ~ 1
+p_a4 ~ 1
+p_a5 ~ 1
+p_a6 ~ 1
+p_a7 ~ 1
+p_a8 ~ 1
+p_a9 ~ 1
+p_mm_a1 ~ 1
+p_mm_a2 ~ 1
+p_mm_a3 ~ 1
+p_mm_a4 ~ 1
+p_mm_a5 ~ 1
+p_mm_a6 ~ 1
+p_mm_a7 ~ 1
+p_mm_a8 ~ 1
+p_c1 ~ 1
+p_c2 ~ 1
+p_c3 ~ 1
+p_c4 ~ 1
+p_c5 ~ 1
+p_c6 ~ 1
+p_c7 ~ 1
+p_c8 ~ 1
+p_c9 ~ 1
+p_mm_c1 ~ 1
+p_mm_c2 ~ 1
+p_mm_c3 ~ 1
+p_mm_c4 ~ 1
+p_mm_c5 ~ 1
+p_mm_c6 ~ 1
+p_mm_c7 ~ 1
+p_mm_c8 ~ 1
+s_rset ~ 0*1
+p_rset ~ 0*1
+s_eval ~ 0*1
+p_eval ~ 0*1
+s_n_f1 ~ 0*1
+p_n_f1 ~ 0*1
+s_n_f2 ~ 0*1
+p_n_f2 ~ 0*1
+s_n_f3 ~ 0*1
+p_n_f3 ~ 0*1
+s_n_f4 ~ 0*1
+p_n_f4 ~ 0*1
+s_n_f5 ~ 0*1
+p_n_f5 ~ 0*1
+s_n_f6 ~ 0*1
+p_n_f6 ~ 0*1
+s_e_f1 ~ 0*1
+p_e_f1 ~ 0*1
+s_e_f2 ~ 0*1
+p_e_f2 ~ 0*1
+s_e_f3 ~ 0*1
+p_e_f3 ~ 0*1
+s_e_f4 ~ 0*1
+p_e_f4 ~ 0*1
+s_e_f5 ~ 0*1
+p_e_f5 ~ 0*1
+s_o_f1 ~ 0*1
+p_o_f1 ~ 0*1
+s_o_f2 ~ 0*1
+p_o_f2 ~ 0*1
+s_o_f3 ~ 0*1
+p_o_f3 ~ 0*1
+s_o_f4 ~ 0*1
+p_o_f4 ~ 0*1
+s_o_f5 ~ 0*1
+p_o_f5 ~ 0*1
+s_o_f6 ~ 0*1
+p_o_f6 ~ 0*1
+s_o_f7 ~ 0*1
+p_o_f7 ~ 0*1
+s_o_f8 ~ 0*1
+p_o_f8 ~ 0*1
+s_a_f1 ~ 0*1
+p_a_f1 ~ 0*1
+s_a_f2 ~ 0*1
+p_a_f2 ~ 0*1
+s_a_f3 ~ 0*1
+p_a_f3 ~ 0*1
+s_a_f4 ~ 0*1
+p_a_f4 ~ 0*1
+s_a_f5 ~ 0*1
+p_a_f5 ~ 0*1
+s_a_f6 ~ 0*1
+p_a_f6 ~ 0*1
+s_a_f7 ~ 0*1
+p_a_f7 ~ 0*1
+s_a_f8 ~ 0*1
+p_a_f8 ~ 0*1
+p_a_f9 ~ 0*1
+s_a_f10 ~ 0*1
+p_a_f10 ~ 0*1
+s_c_f1 ~ 0*1
+p_c_f1 ~ 0*1
+s_c_f3 ~ 0*1
+p_c_f3 ~ 0*1
+s_c_f4 ~ 0*1
+p_c_f4 ~ 0*1
+s_c_f5 ~ 0*1
+p_c_f5 ~ 0*1
+s_ac_f1 ~ 0*1
+p_ac_f1 ~ 0*1
+i_n1 ~ 0*1
+i_n2 ~ 0*1
+i_n4 ~ 0*1
+i_n8 ~ 0*1
+i_mn5 ~ 0*1
+i_e6 ~ 0*1
+i_o3 ~ 0*1
+i_o7 ~ 0*1
+i_o10 ~ 0*1
+i_a1 ~ 0*1
+i_a3 ~ 0*1
+i_a5 ~ 0*1
+i_ma8 ~ 0*1
+i_c5 ~ 0*1
+i_c9 ~ 0*1
+i_mc7 ~ 0*1
+n ~ 0*1
+e ~ 0*1
+o ~ 0*1
+a ~ 0*1
+c ~ 0*1
+s_n ~ 0*1
+p_n ~ 0*1
+s_e ~ 0*1
+p_e ~ 0*1
+s_o ~ 0*1
+p_o ~ 0*1
+s_a ~ 0*1
+p_a ~ 0*1
+s_c ~ 0*1
+p_c ~ 0*1
+
+# MODEL CONSTRAINT quantities: identical expressions; := defines a derived parameter.
+wb10snn := 1 + lnsn2
+wb10sna := an8
+wb10sen := ne2
+wb10see := lese2 + lese8
+wb10sea := ae8
+wb10sec := ce2
+wb10soe := eo4
+wb10soo := 2
+wb10soa := ao9
+wb10soc := sco4 + co9
+wb10san := na1
+wb10sae := ea1 + ea5
+wb10sao := oa5
+wb10saa := lsa1 + lasa5
+wb10sac := ca1
+wb10scn := nc1
+wb10sce := sec5
+wb10scc := 1 + lcsc5
+qb10sn := wb10snn*wb10snn*vn + wb10sna*wb10sna*va
+qb10se := wb10sen*wb10sen*vn + wb10see*wb10see*ve + wb10sea*wb10sea*va + wb10sec*wb10sec*vc
+qb10so := wb10soe*wb10soe*ve + wb10soo*wb10soo*vo + wb10soa*wb10soa*va + wb10soc*wb10soc*vc
+qb10sa := wb10san*wb10san*vn + wb10sae*wb10sae*ve + wb10sao*wb10sao*vo + wb10saa*wb10saa*va + wb10sac*wb10sac*vc
+qb10sc := wb10scn*wb10scn*vn + wb10sce*wb10sce*ve + wb10scc*wb10scc*vc
+rb10sne := (wb10snn*wb10sen*vn + wb10sna*wb10sea*va) / sqrt(qb10sn*qb10se)
+rb10sno := (wb10sna*wb10soa*va) / sqrt(qb10sn*qb10so)
+rb10sna := (wb10snn*wb10san*vn + wb10sna*wb10saa*va) / sqrt(qb10sn*qb10sa)
+rb10snc := (wb10snn*wb10scn*vn) / sqrt(qb10sn*qb10sc)
+rb10seo := (wb10see*wb10soe*ve + wb10sea*wb10soa*va + wb10sec*wb10soc*vc) / sqrt(qb10se*qb10so)
+rb10sea := (wb10sen*wb10san*vn + wb10see*wb10sae*ve + wb10sea*wb10saa*va + wb10sec*wb10sac*vc) / sqrt(qb10se*qb10sa)
+rb10sec := (wb10sen*wb10scn*vn + wb10see*wb10sce*ve + wb10sec*wb10scc*vc) / sqrt(qb10se*qb10sc)
+rb10soa := (wb10soe*wb10sae*ve + wb10soo*wb10sao*vo + wb10soa*wb10saa*va + wb10soc*wb10sac*vc) / sqrt(qb10so*qb10sa)
+rb10soc := (wb10soe*wb10sce*ve + wb10soc*wb10scc*vc) / sqrt(qb10so*qb10sc)
+rb10sac := (wb10san*wb10scn*vn + wb10sae*wb10sce*ve + wb10sac*wb10scc*vc) / sqrt(qb10sa*qb10sc)
+wb10pnn := 1 + lnpn2
+wb10pna := an8
+wb10pen := ne2
+wb10pee := lepe2 + lepe8
+wb10pea := ae8
+wb10pec := ce2
+wb10poe := eo4
+wb10poo := 2
+wb10poa := ao9
+wb10poc := pco4 + co9
+wb10pan := na1
+wb10pae := ea1 + ea5
+wb10pao := oa5
+wb10paa := lpa1 + lapa5
+wb10pac := ca1
+wb10pcn := nc1
+wb10pce := pec5
+wb10pcc := 1 + lcpc5
+qb10pn := wb10pnn*wb10pnn*vn + wb10pna*wb10pna*va
+qb10pe := wb10pen*wb10pen*vn + wb10pee*wb10pee*ve + wb10pea*wb10pea*va + wb10pec*wb10pec*vc
+qb10po := wb10poe*wb10poe*ve + wb10poo*wb10poo*vo + wb10poa*wb10poa*va + wb10poc*wb10poc*vc
+qb10pa := wb10pan*wb10pan*vn + wb10pae*wb10pae*ve + wb10pao*wb10pao*vo + wb10paa*wb10paa*va + wb10pac*wb10pac*vc
+qb10pc := wb10pcn*wb10pcn*vn + wb10pce*wb10pce*ve + wb10pcc*wb10pcc*vc
+rb10pne := (wb10pnn*wb10pen*vn + wb10pna*wb10pea*va) / sqrt(qb10pn*qb10pe)
+rb10pno := (wb10pna*wb10poa*va) / sqrt(qb10pn*qb10po)
+rb10pna := (wb10pnn*wb10pan*vn + wb10pna*wb10paa*va) / sqrt(qb10pn*qb10pa)
+rb10pnc := (wb10pnn*wb10pcn*vn) / sqrt(qb10pn*qb10pc)
+rb10peo := (wb10pee*wb10poe*ve + wb10pea*wb10poa*va + wb10pec*wb10poc*vc) / sqrt(qb10pe*qb10po)
+rb10pea := (wb10pen*wb10pan*vn + wb10pee*wb10pae*ve + wb10pea*wb10paa*va + wb10pec*wb10pac*vc) / sqrt(qb10pe*qb10pa)
+rb10pec := (wb10pen*wb10pcn*vn + wb10pee*wb10pce*ve + wb10pec*wb10pcc*vc) / sqrt(qb10pe*qb10pc)
+rb10poa := (wb10poe*wb10pae*ve + wb10poo*wb10pao*vo + wb10poa*wb10paa*va + wb10poc*wb10pac*vc) / sqrt(qb10po*qb10pa)
+rb10poc := (wb10poe*wb10pce*ve + wb10poc*wb10pcc*vc) / sqrt(qb10po*qb10pc)
+rb10pac := (wb10pan*wb10pcn*vn + wb10pae*wb10pce*ve + wb10pac*wb10pcc*vc) / sqrt(qb10pa*qb10pc)
+wb10lnn := 2 + lnsn2 + lnpn2
+wb10lna := 2*an8
+wb10len := 2*ne2
+wb10lee := lese2 + lese8 + lepe2 + lepe8
+wb10lea := 2*ae8
+wb10lec := 2*ce2
+wb10loe := 2*eo4
+wb10loo := 4
+wb10loa := 2*ao9
+wb10loc := sco4 + 2*co9 + pco4
+wb10lan := 2*na1
+wb10lae := 2*ea1 + 2*ea5
+wb10lao := 2*oa5
+wb10laa := lsa1 + lasa5 + lpa1 + lapa5
+wb10lac := 2*ca1
+wb10lcn := 2*nc1
+wb10lce := sec5 + pec5
+wb10lcc := 2 + lcsc5 + lcpc5
+qb10ln := wb10lnn*wb10lnn*vn + wb10lna*wb10lna*va
+qb10le := wb10len*wb10len*vn + wb10lee*wb10lee*ve + wb10lea*wb10lea*va + wb10lec*wb10lec*vc
+qb10lo := wb10loe*wb10loe*ve + wb10loo*wb10loo*vo + wb10loa*wb10loa*va + wb10loc*wb10loc*vc
+qb10la := wb10lan*wb10lan*vn + wb10lae*wb10lae*ve + wb10lao*wb10lao*vo + wb10laa*wb10laa*va + wb10lac*wb10lac*vc
+qb10lc := wb10lcn*wb10lcn*vn + wb10lce*wb10lce*ve + wb10lcc*wb10lcc*vc
+rb10lne := (wb10lnn*wb10len*vn + wb10lna*wb10lea*va) / sqrt(qb10ln*qb10le)
+rb10lno := (wb10lna*wb10loa*va) / sqrt(qb10ln*qb10lo)
+rb10lna := (wb10lnn*wb10lan*vn + wb10lna*wb10laa*va) / sqrt(qb10ln*qb10la)
+rb10lnc := (wb10lnn*wb10lcn*vn) / sqrt(qb10ln*qb10lc)
+rb10leo := (wb10lee*wb10loe*ve + wb10lea*wb10loa*va + wb10lec*wb10loc*vc) / sqrt(qb10le*qb10lo)
+rb10lea := (wb10len*wb10lan*vn + wb10lee*wb10lae*ve + wb10lea*wb10laa*va + wb10lec*wb10lac*vc) / sqrt(qb10le*qb10la)
+rb10lec := (wb10len*wb10lcn*vn + wb10lee*wb10lce*ve + wb10lec*wb10lcc*vc) / sqrt(qb10le*qb10lc)
+rb10loa := (wb10loe*wb10lae*ve + wb10loo*wb10lao*vo + wb10loa*wb10laa*va + wb10loc*wb10lac*vc) / sqrt(qb10lo*qb10la)
+rb10loc := (wb10loe*wb10lce*ve + wb10loc*wb10lcc*vc) / sqrt(qb10lo*qb10lc)
+rb10lac := (wb10lan*wb10lcn*vn + wb10lae*wb10lce*ve + wb10lac*wb10lcc*vc) / sqrt(qb10la*qb10lc)
+wb15snn := 2 + lnsn2
+wb15sna := an4 + an8
+wb15sen := ne1 + ne2
+wb15see := 1 + lese2 + lese8
+wb15sea := ae8
+wb15sec := ce2
+wb15son := sno1 + no6
+wb15soe := eo1 + eo4
+wb15soo := 2 + loso1
+wb15soa := sao1 + ao6
+wb15soc := sco4 + co6
+wb15san := na4 + na8
+wb15sae := ea8
+wb15saa := lsa4 + lasa7 + lasa8
+wb15sac := ca4
+wb15scn := nc1
+wb15sce := sec5
+wb15scc := 2 + lcsc5
+qb15sn := wb15snn*wb15snn*vn + wb15sna*wb15sna*va
+qb15se := wb15sen*wb15sen*vn + wb15see*wb15see*ve + wb15sea*wb15sea*va + wb15sec*wb15sec*vc
+qb15so := wb15son*wb15son*vn + wb15soe*wb15soe*ve + wb15soo*wb15soo*vo + wb15soa*wb15soa*va + wb15soc*wb15soc*vc
+qb15sa := wb15san*wb15san*vn + wb15sae*wb15sae*ve + wb15saa*wb15saa*va + wb15sac*wb15sac*vc
+qb15sc := wb15scn*wb15scn*vn + wb15sce*wb15sce*ve + wb15scc*wb15scc*vc
+rb15sne := (wb15snn*wb15sen*vn + wb15sna*wb15sea*va) / sqrt(qb15sn*qb15se)
+rb15sno := (wb15snn*wb15son*vn + wb15sna*wb15soa*va) / sqrt(qb15sn*qb15so)
+rb15sna := (wb15snn*wb15san*vn + wb15sna*wb15saa*va) / sqrt(qb15sn*qb15sa)
+rb15snc := (wb15snn*wb15scn*vn) / sqrt(qb15sn*qb15sc)
+rb15seo := (wb15sen*wb15son*vn + wb15see*wb15soe*ve + wb15sea*wb15soa*va + wb15sec*wb15soc*vc) / sqrt(qb15se*qb15so)
+rb15sea := (wb15sen*wb15san*vn + wb15see*wb15sae*ve + wb15sea*wb15saa*va + wb15sec*wb15sac*vc) / sqrt(qb15se*qb15sa)
+rb15sec := (wb15sen*wb15scn*vn + wb15see*wb15sce*ve + wb15sec*wb15scc*vc) / sqrt(qb15se*qb15sc)
+rb15soa := (wb15son*wb15san*vn + wb15soe*wb15sae*ve + wb15soa*wb15saa*va + wb15soc*wb15sac*vc) / sqrt(qb15so*qb15sa)
+rb15soc := (wb15son*wb15scn*vn + wb15soe*wb15sce*ve + wb15soc*wb15scc*vc) / sqrt(qb15so*qb15sc)
+rb15sac := (wb15san*wb15scn*vn + wb15sae*wb15sce*ve + wb15sac*wb15scc*vc) / sqrt(qb15sa*qb15sc)
+wb15pnn := 2 + lnpn2
+wb15pna := an4 + an8
+wb15pen := ne1 + ne2
+wb15pee := 1 + lepe2 + lepe8
+wb15pea := ae8
+wb15pec := ce2
+wb15pon := pno1 + no6
+wb15poe := eo1 + eo4
+wb15poo := 2 + lopo1
+wb15poa := pao1 + ao6
+wb15poc := pco4 + co6
+wb15pan := na4 + na8
+wb15pae := ea8
+wb15paa := lpa4 + lapa7 + lapa8
+wb15pac := ca4
+wb15pcn := nc1
+wb15pce := pec5
+wb15pcc := 2 + lcpc5
+qb15pn := wb15pnn*wb15pnn*vn + wb15pna*wb15pna*va
+qb15pe := wb15pen*wb15pen*vn + wb15pee*wb15pee*ve + wb15pea*wb15pea*va + wb15pec*wb15pec*vc
+qb15po := wb15pon*wb15pon*vn + wb15poe*wb15poe*ve + wb15poo*wb15poo*vo + wb15poa*wb15poa*va + wb15poc*wb15poc*vc
+qb15pa := wb15pan*wb15pan*vn + wb15pae*wb15pae*ve + wb15paa*wb15paa*va + wb15pac*wb15pac*vc
+qb15pc := wb15pcn*wb15pcn*vn + wb15pce*wb15pce*ve + wb15pcc*wb15pcc*vc
+rb15pne := (wb15pnn*wb15pen*vn + wb15pna*wb15pea*va) / sqrt(qb15pn*qb15pe)
+rb15pno := (wb15pnn*wb15pon*vn + wb15pna*wb15poa*va) / sqrt(qb15pn*qb15po)
+rb15pna := (wb15pnn*wb15pan*vn + wb15pna*wb15paa*va) / sqrt(qb15pn*qb15pa)
+rb15pnc := (wb15pnn*wb15pcn*vn) / sqrt(qb15pn*qb15pc)
+rb15peo := (wb15pen*wb15pon*vn + wb15pee*wb15poe*ve + wb15pea*wb15poa*va + wb15pec*wb15poc*vc) / sqrt(qb15pe*qb15po)
+rb15pea := (wb15pen*wb15pan*vn + wb15pee*wb15pae*ve + wb15pea*wb15paa*va + wb15pec*wb15pac*vc) / sqrt(qb15pe*qb15pa)
+rb15pec := (wb15pen*wb15pcn*vn + wb15pee*wb15pce*ve + wb15pec*wb15pcc*vc) / sqrt(qb15pe*qb15pc)
+rb15poa := (wb15pon*wb15pan*vn + wb15poe*wb15pae*ve + wb15poa*wb15paa*va + wb15poc*wb15pac*vc) / sqrt(qb15po*qb15pa)
+rb15poc := (wb15pon*wb15pcn*vn + wb15poe*wb15pce*ve + wb15poc*wb15pcc*vc) / sqrt(qb15po*qb15pc)
+rb15pac := (wb15pan*wb15pcn*vn + wb15pae*wb15pce*ve + wb15pac*wb15pcc*vc) / sqrt(qb15pa*qb15pc)
+wb15lnn := 4 + lnsn2 + lnpn2
+wb15lna := 2*an4 + 2*an8
+wb15len := 2*ne1 + 2*ne2
+wb15lee := 2 + lese2 + lese8 + lepe2 + lepe8
+wb15lea := 2*ae8
+wb15lec := 2*ce2
+wb15lon := sno1 + 2*no6 + pno1
+wb15loe := 2*eo1 + 2*eo4
+wb15loo := 4 + loso1 + lopo1
+wb15loa := sao1 + 2*ao6 + pao1
+wb15loc := sco4 + 2*co6 + pco4
+wb15lan := 2*na4 + 2*na8
+wb15lae := 2*ea8
+wb15laa := lsa4 + lasa7 + lasa8 + lpa4 + lapa7 + lapa8
+wb15lac := 2*ca4
+wb15lcn := 2*nc1
+wb15lce := sec5 + pec5
+wb15lcc := 4 + lcsc5 + lcpc5
+qb15ln := wb15lnn*wb15lnn*vn + wb15lna*wb15lna*va
+qb15le := wb15len*wb15len*vn + wb15lee*wb15lee*ve + wb15lea*wb15lea*va + wb15lec*wb15lec*vc
+qb15lo := wb15lon*wb15lon*vn + wb15loe*wb15loe*ve + wb15loo*wb15loo*vo + wb15loa*wb15loa*va + wb15loc*wb15loc*vc
+qb15la := wb15lan*wb15lan*vn + wb15lae*wb15lae*ve + wb15laa*wb15laa*va + wb15lac*wb15lac*vc
+qb15lc := wb15lcn*wb15lcn*vn + wb15lce*wb15lce*ve + wb15lcc*wb15lcc*vc
+rb15lne := (wb15lnn*wb15len*vn + wb15lna*wb15lea*va) / sqrt(qb15ln*qb15le)
+rb15lno := (wb15lnn*wb15lon*vn + wb15lna*wb15loa*va) / sqrt(qb15ln*qb15lo)
+rb15lna := (wb15lnn*wb15lan*vn + wb15lna*wb15laa*va) / sqrt(qb15ln*qb15la)
+rb15lnc := (wb15lnn*wb15lcn*vn) / sqrt(qb15ln*qb15lc)
+rb15leo := (wb15len*wb15lon*vn + wb15lee*wb15loe*ve + wb15lea*wb15loa*va + wb15lec*wb15loc*vc) / sqrt(qb15le*qb15lo)
+rb15lea := (wb15len*wb15lan*vn + wb15lee*wb15lae*ve + wb15lea*wb15laa*va + wb15lec*wb15lac*vc) / sqrt(qb15le*qb15la)
+rb15lec := (wb15len*wb15lcn*vn + wb15lee*wb15lce*ve + wb15lec*wb15lcc*vc) / sqrt(qb15le*qb15lc)
+rb15loa := (wb15lon*wb15lan*vn + wb15loe*wb15lae*ve + wb15loa*wb15laa*va + wb15loc*wb15lac*vc) / sqrt(qb15lo*qb15la)
+rb15loc := (wb15lon*wb15lcn*vn + wb15loe*wb15lce*ve + wb15loc*wb15lcc*vc) / sqrt(qb15lo*qb15lc)
+rb15lac := (wb15lan*wb15lcn*vn + wb15lae*wb15lce*ve + wb15lac*wb15lcc*vc) / sqrt(qb15la*qb15lc)
+wb44snn := 7 + lnsn2
+wb44sne := en1
+wb44sna := an1 + san3 + an4 + an6 + an7 + an8
+wb44snc := cn1
+wb44sen := ne1 + ne2 + ne3 + ne5
+wb44see := 2 + lese2 + lese3 + lese5 + lese6 + lese7 + lese8
+wb44seo := oe4
+wb44sea := ae6 + ae8
+wb44sec := ce2
+wb44son := sno1 + sno3 + sno5 + no6 + no7 + sno8
+wb44soe := eo1 + eo4 + eo7
+wb44soo := 8 + loso1 + loso3
+wb44soa := sao1 + ao3 + ao5 + ao6 + ao7 + sao8 + ao9
+wb44soc := co2 + sco4 + co6 + co7 + co8 + co9 + co10
+wb44san := na1 + na2 + na3 + na4 + na8
+wb44sae := ea1 + ea2 + ea3 + ea5 + ea6 + ea8
+wb44sao := oa5
+wb44saa := 2 + lsa1 + lsa3 + lsa4 + lasa5 + lasa6 + lasa7 + lasa8
+wb44sac := ca1 + ca4 + ca9
+wb44scn := nc1 + nc9
+wb44sce := sec5 + sec8
+wb44sco := soc6
+wb44sca := ac9
+wb44scc := 5 + lcsc2 + lcsc3 + lcsc5 + lcsc6
+qb44sn := wb44snn*wb44snn*vn + wb44sne*wb44sne*ve + wb44sna*wb44sna*va + wb44snc*wb44snc*vc
+qb44se := wb44sen*wb44sen*vn + wb44see*wb44see*ve + wb44seo*wb44seo*vo + wb44sea*wb44sea*va + wb44sec*wb44sec*vc
+qb44so := wb44son*wb44son*vn + wb44soe*wb44soe*ve + wb44soo*wb44soo*vo + wb44soa*wb44soa*va + wb44soc*wb44soc*vc
+qb44sa := wb44san*wb44san*vn + wb44sae*wb44sae*ve + wb44sao*wb44sao*vo + wb44saa*wb44saa*va + wb44sac*wb44sac*vc
+qb44sc := wb44scn*wb44scn*vn + wb44sce*wb44sce*ve + wb44sco*wb44sco*vo + wb44sca*wb44sca*va + wb44scc*wb44scc*vc
+rb44sne := (wb44snn*wb44sen*vn + wb44sne*wb44see*ve + wb44sna*wb44sea*va + wb44snc*wb44sec*vc) / sqrt(qb44sn*qb44se)
+rb44sno := (wb44snn*wb44son*vn + wb44sne*wb44soe*ve + wb44sna*wb44soa*va + wb44snc*wb44soc*vc) / sqrt(qb44sn*qb44so)
+rb44sna := (wb44snn*wb44san*vn + wb44sne*wb44sae*ve + wb44sna*wb44saa*va + wb44snc*wb44sac*vc) / sqrt(qb44sn*qb44sa)
+rb44snc := (wb44snn*wb44scn*vn + wb44sne*wb44sce*ve + wb44sna*wb44sca*va + wb44snc*wb44scc*vc) / sqrt(qb44sn*qb44sc)
+rb44seo := (wb44sen*wb44son*vn + wb44see*wb44soe*ve + wb44seo*wb44soo*vo + wb44sea*wb44soa*va + wb44sec*wb44soc*vc) / sqrt(qb44se*qb44so)
+rb44sea := (wb44sen*wb44san*vn + wb44see*wb44sae*ve + wb44seo*wb44sao*vo + wb44sea*wb44saa*va + wb44sec*wb44sac*vc) / sqrt(qb44se*qb44sa)
+rb44sec := (wb44sen*wb44scn*vn + wb44see*wb44sce*ve + wb44seo*wb44sco*vo + wb44sea*wb44sca*va + wb44sec*wb44scc*vc) / sqrt(qb44se*qb44sc)
+rb44soa := (wb44son*wb44san*vn + wb44soe*wb44sae*ve + wb44soo*wb44sao*vo + wb44soa*wb44saa*va + wb44soc*wb44sac*vc) / sqrt(qb44so*qb44sa)
+rb44soc := (wb44son*wb44scn*vn + wb44soe*wb44sce*ve + wb44soo*wb44sco*vo + wb44soa*wb44sca*va + wb44soc*wb44scc*vc) / sqrt(qb44so*qb44sc)
+rb44sac := (wb44san*wb44scn*vn + wb44sae*wb44sce*ve + wb44sao*wb44sco*vo + wb44saa*wb44sca*va + wb44sac*wb44scc*vc) / sqrt(qb44sa*qb44sc)
+wb44pnn := 7 + lnpn2
+wb44pne := en1
+wb44pna := an1 + pan3 + an4 + an6 + an7 + an8
+wb44pnc := cn1
+wb44pen := ne1 + ne2 + ne3 + ne5
+wb44pee := 2 + lepe2 + lepe3 + lepe5 + lepe6 + lepe7 + lepe8
+wb44peo := oe4
+wb44pea := ae6 + ae8
+wb44pec := ce2
+wb44pon := pno1 + pno3 + pno5 + no6 + no7 + pno8
+wb44poe := eo1 + eo4 + eo7
+wb44poo := 8 + lopo1 + lopo3
+wb44poa := pao1 + ao3 + ao5 + ao6 + ao7 + pao8 + ao9
+wb44poc := co2 + pco4 + co6 + co7 + co8 + co9 + co10
+wb44pan := na1 + na2 + na3 + na4 + na8
+wb44pae := ea1 + ea2 + ea3 + ea5 + ea6 + ea8
+wb44pao := oa5
+wb44paa := 2 + lpa1 + lpa3 + lpa4 + lapa5 + lapa6 + lapa7 + lapa8
+wb44pac := ca1 + ca4 + ca9
+wb44pcn := nc1 + nc9
+wb44pce := pec5 + pec8
+wb44pco := poc6
+wb44pca := ac9
+wb44pcc := 5 + lcpc2 + lcpc3 + lcpc5 + lcpc6
+qb44pn := wb44pnn*wb44pnn*vn + wb44pne*wb44pne*ve + wb44pna*wb44pna*va + wb44pnc*wb44pnc*vc
+qb44pe := wb44pen*wb44pen*vn + wb44pee*wb44pee*ve + wb44peo*wb44peo*vo + wb44pea*wb44pea*va + wb44pec*wb44pec*vc
+qb44po := wb44pon*wb44pon*vn + wb44poe*wb44poe*ve + wb44poo*wb44poo*vo + wb44poa*wb44poa*va + wb44poc*wb44poc*vc
+qb44pa := wb44pan*wb44pan*vn + wb44pae*wb44pae*ve + wb44pao*wb44pao*vo + wb44paa*wb44paa*va + wb44pac*wb44pac*vc
+qb44pc := wb44pcn*wb44pcn*vn + wb44pce*wb44pce*ve + wb44pco*wb44pco*vo + wb44pca*wb44pca*va + wb44pcc*wb44pcc*vc
+rb44pne := (wb44pnn*wb44pen*vn + wb44pne*wb44pee*ve + wb44pna*wb44pea*va + wb44pnc*wb44pec*vc) / sqrt(qb44pn*qb44pe)
+rb44pno := (wb44pnn*wb44pon*vn + wb44pne*wb44poe*ve + wb44pna*wb44poa*va + wb44pnc*wb44poc*vc) / sqrt(qb44pn*qb44po)
+rb44pna := (wb44pnn*wb44pan*vn + wb44pne*wb44pae*ve + wb44pna*wb44paa*va + wb44pnc*wb44pac*vc) / sqrt(qb44pn*qb44pa)
+rb44pnc := (wb44pnn*wb44pcn*vn + wb44pne*wb44pce*ve + wb44pna*wb44pca*va + wb44pnc*wb44pcc*vc) / sqrt(qb44pn*qb44pc)
+rb44peo := (wb44pen*wb44pon*vn + wb44pee*wb44poe*ve + wb44peo*wb44poo*vo + wb44pea*wb44poa*va + wb44pec*wb44poc*vc) / sqrt(qb44pe*qb44po)
+rb44pea := (wb44pen*wb44pan*vn + wb44pee*wb44pae*ve + wb44peo*wb44pao*vo + wb44pea*wb44paa*va + wb44pec*wb44pac*vc) / sqrt(qb44pe*qb44pa)
+rb44pec := (wb44pen*wb44pcn*vn + wb44pee*wb44pce*ve + wb44peo*wb44pco*vo + wb44pea*wb44pca*va + wb44pec*wb44pcc*vc) / sqrt(qb44pe*qb44pc)
+rb44poa := (wb44pon*wb44pan*vn + wb44poe*wb44pae*ve + wb44poo*wb44pao*vo + wb44poa*wb44paa*va + wb44poc*wb44pac*vc) / sqrt(qb44po*qb44pa)
+rb44poc := (wb44pon*wb44pcn*vn + wb44poe*wb44pce*ve + wb44poo*wb44pco*vo + wb44poa*wb44pca*va + wb44poc*wb44pcc*vc) / sqrt(qb44po*qb44pc)
+rb44pac := (wb44pan*wb44pcn*vn + wb44pae*wb44pce*ve + wb44pao*wb44pco*vo + wb44paa*wb44pca*va + wb44pac*wb44pcc*vc) / sqrt(qb44pa*qb44pc)
+wb44lnn := 14 + lnsn2 + lnpn2
+wb44lne := 2*en1
+wb44lna := 2*an1 + san3 + 2*an4 + 2*an6 + 2*an7 + 2*an8 + pan3
+wb44lnc := 2*cn1
+wb44len := 2*ne1 + 2*ne2 + 2*ne3 + 2*ne5
+wb44lee := 4 + lese2 + lese3 + lese5 + lese6 + lese7 + lese8 + lepe2 + lepe3 + lepe5 + lepe6 + lepe7 + lepe8
+wb44leo := 2*oe4
+wb44lea := 2*ae6 + 2*ae8
+wb44lec := 2*ce2
+wb44lon := sno1 + sno3 + sno5 + 2*no6 + 2*no7 + sno8 + pno1 + pno3 + pno5 + pno8
+wb44loe := 2*eo1 + 2*eo4 + 2*eo7
+wb44loo := 16 + loso1 + loso3 + lopo1 + lopo3
+wb44loa := sao1 + 2*ao3 + 2*ao5 + 2*ao6 + 2*ao7 + sao8 + 2*ao9 + pao1 + pao8
+wb44loc := 2*co2 + sco4 + 2*co6 + 2*co7 + 2*co8 + 2*co9 + 2*co10 + pco4
+wb44lan := 2*na1 + 2*na2 + 2*na3 + 2*na4 + 2*na8
+wb44lae := 2*ea1 + 2*ea2 + 2*ea3 + 2*ea5 + 2*ea6 + 2*ea8
+wb44lao := 2*oa5
+wb44laa := 4 + lsa1 + lsa3 + lsa4 + lasa5 + lasa6 + lasa7 + lasa8 + lpa1 + lpa3 + lpa4 + lapa5 + lapa6 + lapa7 + lapa8
+wb44lac := 2*ca1 + 2*ca4 + 2*ca9
+wb44lcn := 2*nc1 + 2*nc9
+wb44lce := sec5 + sec8 + pec5 + pec8
+wb44lco := soc6 + poc6
+wb44lca := 2*ac9
+wb44lcc := 10 + lcsc2 + lcsc3 + lcsc5 + lcsc6 + lcpc2 + lcpc3 + lcpc5 + lcpc6
+qb44ln := wb44lnn*wb44lnn*vn + wb44lne*wb44lne*ve + wb44lna*wb44lna*va + wb44lnc*wb44lnc*vc
+qb44le := wb44len*wb44len*vn + wb44lee*wb44lee*ve + wb44leo*wb44leo*vo + wb44lea*wb44lea*va + wb44lec*wb44lec*vc
+qb44lo := wb44lon*wb44lon*vn + wb44loe*wb44loe*ve + wb44loo*wb44loo*vo + wb44loa*wb44loa*va + wb44loc*wb44loc*vc
+qb44la := wb44lan*wb44lan*vn + wb44lae*wb44lae*ve + wb44lao*wb44lao*vo + wb44laa*wb44laa*va + wb44lac*wb44lac*vc
+qb44lc := wb44lcn*wb44lcn*vn + wb44lce*wb44lce*ve + wb44lco*wb44lco*vo + wb44lca*wb44lca*va + wb44lcc*wb44lcc*vc
+rb44lne := (wb44lnn*wb44len*vn + wb44lne*wb44lee*ve + wb44lna*wb44lea*va + wb44lnc*wb44lec*vc) / sqrt(qb44ln*qb44le)
+rb44lno := (wb44lnn*wb44lon*vn + wb44lne*wb44loe*ve + wb44lna*wb44loa*va + wb44lnc*wb44loc*vc) / sqrt(qb44ln*qb44lo)
+rb44lna := (wb44lnn*wb44lan*vn + wb44lne*wb44lae*ve + wb44lna*wb44laa*va + wb44lnc*wb44lac*vc) / sqrt(qb44ln*qb44la)
+rb44lnc := (wb44lnn*wb44lcn*vn + wb44lne*wb44lce*ve + wb44lna*wb44lca*va + wb44lnc*wb44lcc*vc) / sqrt(qb44ln*qb44lc)
+rb44leo := (wb44len*wb44lon*vn + wb44lee*wb44loe*ve + wb44leo*wb44loo*vo + wb44lea*wb44loa*va + wb44lec*wb44loc*vc) / sqrt(qb44le*qb44lo)
+rb44lea := (wb44len*wb44lan*vn + wb44lee*wb44lae*ve + wb44leo*wb44lao*vo + wb44lea*wb44laa*va + wb44lec*wb44lac*vc) / sqrt(qb44le*qb44la)
+rb44lec := (wb44len*wb44lcn*vn + wb44lee*wb44lce*ve + wb44leo*wb44lco*vo + wb44lea*wb44lca*va + wb44lec*wb44lcc*vc) / sqrt(qb44le*qb44lc)
+rb44loa := (wb44lon*wb44lan*vn + wb44loe*wb44lae*ve + wb44loo*wb44lao*vo + wb44loa*wb44laa*va + wb44loc*wb44lac*vc) / sqrt(qb44lo*qb44la)
+rb44loc := (wb44lon*wb44lcn*vn + wb44loe*wb44lce*ve + wb44loo*wb44lco*vo + wb44loa*wb44lca*va + wb44loc*wb44lcc*vc) / sqrt(qb44lo*qb44lc)
+rb44lac := (wb44lan*wb44lcn*vn + wb44lae*wb44lce*ve + wb44lao*wb44lco*vo + wb44laa*wb44lca*va + wb44lac*wb44lcc*vc) / sqrt(qb44la*qb44lc)
+wm40snn := 4 + lnsmn1 + lnsmn2 + lnsmn3 + lnsmn8
+wm40sne := emn5 + emn6
+wm40sna := amn4 + samn5 + amn6 + amn7
+wm40sen := nme5 + nme7
+wm40see := 3 + lesme1 + lesme3 + lesme4 + lesme5 + lesme6
+wm40sea := ame1 + ame2 + ame5 + ame8
+wm40sec := cme4
+wm40soo := 6 + losmo5 + losmo8
+wm40soa := amo1 + amo3 + amo5
+wm40soc := cmo1 + cmo4
+wm40san := nma3 + nma5 + nma6 + nma8
+wm40sae := ema1 + ema3 + ema5 + ema6 + ema7 + ema8
+wm40sao := oma7
+wm40saa := 1 + lsm1 + lsm3 + lsm4 + lsm5 + lsm6 + lsm7 + lsm8
+wm40sac := cma3
+wm40sce := emc6
+wm40sca := amc7 + amc8
+wm40scc := 4 + lcsmc1 + lcsmc3 + lcsmc4 + lcsmc6
+qm40sn := wm40snn*wm40snn*vn + wm40sne*wm40sne*ve + wm40sna*wm40sna*va
+qm40se := wm40sen*wm40sen*vn + wm40see*wm40see*ve + wm40sea*wm40sea*va + wm40sec*wm40sec*vc
+qm40so := wm40soo*wm40soo*vo + wm40soa*wm40soa*va + wm40soc*wm40soc*vc
+qm40sa := wm40san*wm40san*vn + wm40sae*wm40sae*ve + wm40sao*wm40sao*vo + wm40saa*wm40saa*va + wm40sac*wm40sac*vc
+qm40sc := wm40sce*wm40sce*ve + wm40sca*wm40sca*va + wm40scc*wm40scc*vc
+rm40sne := (wm40snn*wm40sen*vn + wm40sne*wm40see*ve + wm40sna*wm40sea*va) / sqrt(qm40sn*qm40se)
+rm40sno := (wm40sna*wm40soa*va) / sqrt(qm40sn*qm40so)
+rm40sna := (wm40snn*wm40san*vn + wm40sne*wm40sae*ve + wm40sna*wm40saa*va) / sqrt(qm40sn*qm40sa)
+rm40snc := (wm40sne*wm40sce*ve + wm40sna*wm40sca*va) / sqrt(qm40sn*qm40sc)
+rm40seo := (wm40sea*wm40soa*va + wm40sec*wm40soc*vc) / sqrt(qm40se*qm40so)
+rm40sea := (wm40sen*wm40san*vn + wm40see*wm40sae*ve + wm40sea*wm40saa*va + wm40sec*wm40sac*vc) / sqrt(qm40se*qm40sa)
+rm40sec := (wm40see*wm40sce*ve + wm40sea*wm40sca*va + wm40sec*wm40scc*vc) / sqrt(qm40se*qm40sc)
+rm40soa := (wm40soo*wm40sao*vo + wm40soa*wm40saa*va + wm40soc*wm40sac*vc) / sqrt(qm40so*qm40sa)
+rm40soc := (wm40soa*wm40sca*va + wm40soc*wm40scc*vc) / sqrt(qm40so*qm40sc)
+rm40sac := (wm40sae*wm40sce*ve + wm40saa*wm40sca*va + wm40sac*wm40scc*vc) / sqrt(qm40sa*qm40sc)
+wm40pnn := 4 + lnpmn1 + lnpmn2 + lnpmn3 + lnpmn8
+wm40pne := emn5 + emn6
+wm40pna := amn4 + pamn5 + amn6 + amn7
+wm40pen := nme5 + nme7
+wm40pee := 3 + lepme1 + lepme3 + lepme4 + lepme5 + lepme6
+wm40pea := ame1 + ame2 + ame5 + ame8
+wm40pec := cme4
+wm40poo := 6 + lopmo5 + lopmo8
+wm40poa := amo1 + amo3 + amo5
+wm40poc := cmo1 + cmo4
+wm40pan := nma3 + nma5 + nma6 + nma8
+wm40pae := ema1 + ema3 + ema5 + ema6 + ema7 + ema8
+wm40pao := oma7
+wm40paa := 1 + lpm1 + lpm3 + lpm4 + lpm5 + lpm6 + lpm7 + lpm8
+wm40pac := cma3
+wm40pce := emc6
+wm40pca := amc7 + amc8
+wm40pcc := 4 + lcpmc1 + lcpmc3 + lcpmc4 + lcpmc6
+qm40pn := wm40pnn*wm40pnn*vn + wm40pne*wm40pne*ve + wm40pna*wm40pna*va
+qm40pe := wm40pen*wm40pen*vn + wm40pee*wm40pee*ve + wm40pea*wm40pea*va + wm40pec*wm40pec*vc
+qm40po := wm40poo*wm40poo*vo + wm40poa*wm40poa*va + wm40poc*wm40poc*vc
+qm40pa := wm40pan*wm40pan*vn + wm40pae*wm40pae*ve + wm40pao*wm40pao*vo + wm40paa*wm40paa*va + wm40pac*wm40pac*vc
+qm40pc := wm40pce*wm40pce*ve + wm40pca*wm40pca*va + wm40pcc*wm40pcc*vc
+rm40pne := (wm40pnn*wm40pen*vn + wm40pne*wm40pee*ve + wm40pna*wm40pea*va) / sqrt(qm40pn*qm40pe)
+rm40pno := (wm40pna*wm40poa*va) / sqrt(qm40pn*qm40po)
+rm40pna := (wm40pnn*wm40pan*vn + wm40pne*wm40pae*ve + wm40pna*wm40paa*va) / sqrt(qm40pn*qm40pa)
+rm40pnc := (wm40pne*wm40pce*ve + wm40pna*wm40pca*va) / sqrt(qm40pn*qm40pc)
+rm40peo := (wm40pea*wm40poa*va + wm40pec*wm40poc*vc) / sqrt(qm40pe*qm40po)
+rm40pea := (wm40pen*wm40pan*vn + wm40pee*wm40pae*ve + wm40pea*wm40paa*va + wm40pec*wm40pac*vc) / sqrt(qm40pe*qm40pa)
+rm40pec := (wm40pee*wm40pce*ve + wm40pea*wm40pca*va + wm40pec*wm40pcc*vc) / sqrt(qm40pe*qm40pc)
+rm40poa := (wm40poo*wm40pao*vo + wm40poa*wm40paa*va + wm40poc*wm40pac*vc) / sqrt(qm40po*qm40pa)
+rm40poc := (wm40poa*wm40pca*va + wm40poc*wm40pcc*vc) / sqrt(qm40po*qm40pc)
+rm40pac := (wm40pae*wm40pce*ve + wm40paa*wm40pca*va + wm40pac*wm40pcc*vc) / sqrt(qm40pa*qm40pc)
+wm40lnn := 8 + lnsmn1 + lnsmn2 + lnsmn3 + lnsmn8 + lnpmn1 + lnpmn2 + lnpmn3 + lnpmn8
+wm40lne := 2*emn5 + 2*emn6
+wm40lna := 2*amn4 + samn5 + 2*amn6 + 2*amn7 + pamn5
+wm40len := 2*nme5 + 2*nme7
+wm40lee := 6 + lesme1 + lesme3 + lesme4 + lesme5 + lesme6 + lepme1 + lepme3 + lepme4 + lepme5 + lepme6
+wm40lea := 2*ame1 + 2*ame2 + 2*ame5 + 2*ame8
+wm40lec := 2*cme4
+wm40loo := 12 + losmo5 + losmo8 + lopmo5 + lopmo8
+wm40loa := 2*amo1 + 2*amo3 + 2*amo5
+wm40loc := 2*cmo1 + 2*cmo4
+wm40lan := 2*nma3 + 2*nma5 + 2*nma6 + 2*nma8
+wm40lae := 2*ema1 + 2*ema3 + 2*ema5 + 2*ema6 + 2*ema7 + 2*ema8
+wm40lao := 2*oma7
+wm40laa := 2 + lsm1 + lsm3 + lsm4 + lsm5 + lsm6 + lsm7 + lsm8 + lpm1 + lpm3 + lpm4 + lpm5 + lpm6 + lpm7 + lpm8
+wm40lac := 2*cma3
+wm40lce := 2*emc6
+wm40lca := 2*amc7 + 2*amc8
+wm40lcc := 8 + lcsmc1 + lcsmc3 + lcsmc4 + lcsmc6 + lcpmc1 + lcpmc3 + lcpmc4 + lcpmc6
+qm40ln := wm40lnn*wm40lnn*vn + wm40lne*wm40lne*ve + wm40lna*wm40lna*va
+qm40le := wm40len*wm40len*vn + wm40lee*wm40lee*ve + wm40lea*wm40lea*va + wm40lec*wm40lec*vc
+qm40lo := wm40loo*wm40loo*vo + wm40loa*wm40loa*va + wm40loc*wm40loc*vc
+qm40la := wm40lan*wm40lan*vn + wm40lae*wm40lae*ve + wm40lao*wm40lao*vo + wm40laa*wm40laa*va + wm40lac*wm40lac*vc
+qm40lc := wm40lce*wm40lce*ve + wm40lca*wm40lca*va + wm40lcc*wm40lcc*vc
+rm40lne := (wm40lnn*wm40len*vn + wm40lne*wm40lee*ve + wm40lna*wm40lea*va) / sqrt(qm40ln*qm40le)
+rm40lno := (wm40lna*wm40loa*va) / sqrt(qm40ln*qm40lo)
+rm40lna := (wm40lnn*wm40lan*vn + wm40lne*wm40lae*ve + wm40lna*wm40laa*va) / sqrt(qm40ln*qm40la)
+rm40lnc := (wm40lne*wm40lce*ve + wm40lna*wm40lca*va) / sqrt(qm40ln*qm40lc)
+rm40leo := (wm40lea*wm40loa*va + wm40lec*wm40loc*vc) / sqrt(qm40le*qm40lo)
+rm40lea := (wm40len*wm40lan*vn + wm40lee*wm40lae*ve + wm40lea*wm40laa*va + wm40lec*wm40lac*vc) / sqrt(qm40le*qm40la)
+rm40lec := (wm40lee*wm40lce*ve + wm40lea*wm40lca*va + wm40lec*wm40lcc*vc) / sqrt(qm40le*qm40lc)
+rm40loa := (wm40loo*wm40lao*vo + wm40loa*wm40laa*va + wm40loc*wm40lac*vc) / sqrt(qm40lo*qm40la)
+rm40loc := (wm40loa*wm40lca*va + wm40loc*wm40lcc*vc) / sqrt(qm40lo*qm40lc)
+rm40lac := (wm40lae*wm40lce*ve + wm40laa*wm40lca*va + wm40lac*wm40lcc*vc) / sqrt(qm40la*qm40lc)
+wa84snn := 11 + lnsn2 + lnsmn1 + lnsmn2 + lnsmn3 + lnsmn8
+wa84sne := en1 + emn5 + emn6
+wa84sna := an1 + san3 + an4 + an6 + an7 + an8 + amn4 + samn5 + amn6 + amn7
+wa84snc := cn1
+wa84sen := ne1 + ne2 + ne3 + ne5 + nme5 + nme7
+wa84see := 5 + lese2 + lese3 + lese5 + lese6 + lese7 + lese8 + lesme1 + lesme3 + lesme4 + lesme5 + lesme6
+wa84seo := oe4
+wa84sea := ae6 + ae8 + ame1 + ame2 + ame5 + ame8
+wa84sec := ce2 + cme4
+wa84son := sno1 + sno3 + sno5 + no6 + no7 + sno8
+wa84soe := eo1 + eo4 + eo7
+wa84soo := 14 + loso1 + loso3 + losmo5 + losmo8
+wa84soa := sao1 + ao3 + ao5 + ao6 + ao7 + sao8 + ao9 + amo1 + amo3 + amo5
+wa84soc := co2 + sco4 + co6 + co7 + co8 + co9 + co10 + cmo1 + cmo4
+wa84san := na1 + na2 + na3 + na4 + na8 + nma3 + nma5 + nma6 + nma8
+wa84sae := ea1 + ea2 + ea3 + ea5 + ea6 + ea8 + ema1 + ema3 + ema5 + ema6 + ema7 + ema8
+wa84sao := oa5 + oma7
+wa84saa := 3 + lsa1 + lsa3 + lsa4 + lasa5 + lasa6 + lasa7 + lasa8 + lsm1 + lsm3 + lsm4 + lsm5 + lsm6 + lsm7 + lsm8
+wa84sac := ca1 + ca4 + ca9 + cma3
+wa84scn := nc1 + nc9
+wa84sce := sec5 + sec8 + emc6
+wa84sco := soc6
+wa84sca := ac9 + amc7 + amc8
+wa84scc := 9 + lcsc2 + lcsc3 + lcsc5 + lcsc6 + lcsmc1 + lcsmc3 + lcsmc4 + lcsmc6
+qa84sn := wa84snn*wa84snn*vn + wa84sne*wa84sne*ve + wa84sna*wa84sna*va + wa84snc*wa84snc*vc
+qa84se := wa84sen*wa84sen*vn + wa84see*wa84see*ve + wa84seo*wa84seo*vo + wa84sea*wa84sea*va + wa84sec*wa84sec*vc
+qa84so := wa84son*wa84son*vn + wa84soe*wa84soe*ve + wa84soo*wa84soo*vo + wa84soa*wa84soa*va + wa84soc*wa84soc*vc
+qa84sa := wa84san*wa84san*vn + wa84sae*wa84sae*ve + wa84sao*wa84sao*vo + wa84saa*wa84saa*va + wa84sac*wa84sac*vc
+qa84sc := wa84scn*wa84scn*vn + wa84sce*wa84sce*ve + wa84sco*wa84sco*vo + wa84sca*wa84sca*va + wa84scc*wa84scc*vc
+ra84sne := (wa84snn*wa84sen*vn + wa84sne*wa84see*ve + wa84sna*wa84sea*va + wa84snc*wa84sec*vc) / sqrt(qa84sn*qa84se)
+ra84sno := (wa84snn*wa84son*vn + wa84sne*wa84soe*ve + wa84sna*wa84soa*va + wa84snc*wa84soc*vc) / sqrt(qa84sn*qa84so)
+ra84sna := (wa84snn*wa84san*vn + wa84sne*wa84sae*ve + wa84sna*wa84saa*va + wa84snc*wa84sac*vc) / sqrt(qa84sn*qa84sa)
+ra84snc := (wa84snn*wa84scn*vn + wa84sne*wa84sce*ve + wa84sna*wa84sca*va + wa84snc*wa84scc*vc) / sqrt(qa84sn*qa84sc)
+ra84seo := (wa84sen*wa84son*vn + wa84see*wa84soe*ve + wa84seo*wa84soo*vo + wa84sea*wa84soa*va + wa84sec*wa84soc*vc) / sqrt(qa84se*qa84so)
+ra84sea := (wa84sen*wa84san*vn + wa84see*wa84sae*ve + wa84seo*wa84sao*vo + wa84sea*wa84saa*va + wa84sec*wa84sac*vc) / sqrt(qa84se*qa84sa)
+ra84sec := (wa84sen*wa84scn*vn + wa84see*wa84sce*ve + wa84seo*wa84sco*vo + wa84sea*wa84sca*va + wa84sec*wa84scc*vc) / sqrt(qa84se*qa84sc)
+ra84soa := (wa84son*wa84san*vn + wa84soe*wa84sae*ve + wa84soo*wa84sao*vo + wa84soa*wa84saa*va + wa84soc*wa84sac*vc) / sqrt(qa84so*qa84sa)
+ra84soc := (wa84son*wa84scn*vn + wa84soe*wa84sce*ve + wa84soo*wa84sco*vo + wa84soa*wa84sca*va + wa84soc*wa84scc*vc) / sqrt(qa84so*qa84sc)
+ra84sac := (wa84san*wa84scn*vn + wa84sae*wa84sce*ve + wa84sao*wa84sco*vo + wa84saa*wa84sca*va + wa84sac*wa84scc*vc) / sqrt(qa84sa*qa84sc)
+wa84pnn := 11 + lnpn2 + lnpmn1 + lnpmn2 + lnpmn3 + lnpmn8
+wa84pne := en1 + emn5 + emn6
+wa84pna := an1 + pan3 + an4 + an6 + an7 + an8 + amn4 + pamn5 + amn6 + amn7
+wa84pnc := cn1
+wa84pen := ne1 + ne2 + ne3 + ne5 + nme5 + nme7
+wa84pee := 5 + lepe2 + lepe3 + lepe5 + lepe6 + lepe7 + lepe8 + lepme1 + lepme3 + lepme4 + lepme5 + lepme6
+wa84peo := oe4
+wa84pea := ae6 + ae8 + ame1 + ame2 + ame5 + ame8
+wa84pec := ce2 + cme4
+wa84pon := pno1 + pno3 + pno5 + no6 + no7 + pno8
+wa84poe := eo1 + eo4 + eo7
+wa84poo := 14 + lopo1 + lopo3 + lopmo5 + lopmo8
+wa84poa := pao1 + ao3 + ao5 + ao6 + ao7 + pao8 + ao9 + amo1 + amo3 + amo5
+wa84poc := co2 + pco4 + co6 + co7 + co8 + co9 + co10 + cmo1 + cmo4
+wa84pan := na1 + na2 + na3 + na4 + na8 + nma3 + nma5 + nma6 + nma8
+wa84pae := ea1 + ea2 + ea3 + ea5 + ea6 + ea8 + ema1 + ema3 + ema5 + ema6 + ema7 + ema8
+wa84pao := oa5 + oma7
+wa84paa := 3 + lpa1 + lpa3 + lpa4 + lapa5 + lapa6 + lapa7 + lapa8 + lpm1 + lpm3 + lpm4 + lpm5 + lpm6 + lpm7 + lpm8
+wa84pac := ca1 + ca4 + ca9 + cma3
+wa84pcn := nc1 + nc9
+wa84pce := pec5 + pec8 + emc6
+wa84pco := poc6
+wa84pca := ac9 + amc7 + amc8
+wa84pcc := 9 + lcpc2 + lcpc3 + lcpc5 + lcpc6 + lcpmc1 + lcpmc3 + lcpmc4 + lcpmc6
+qa84pn := wa84pnn*wa84pnn*vn + wa84pne*wa84pne*ve + wa84pna*wa84pna*va + wa84pnc*wa84pnc*vc
+qa84pe := wa84pen*wa84pen*vn + wa84pee*wa84pee*ve + wa84peo*wa84peo*vo + wa84pea*wa84pea*va + wa84pec*wa84pec*vc
+qa84po := wa84pon*wa84pon*vn + wa84poe*wa84poe*ve + wa84poo*wa84poo*vo + wa84poa*wa84poa*va + wa84poc*wa84poc*vc
+qa84pa := wa84pan*wa84pan*vn + wa84pae*wa84pae*ve + wa84pao*wa84pao*vo + wa84paa*wa84paa*va + wa84pac*wa84pac*vc
+qa84pc := wa84pcn*wa84pcn*vn + wa84pce*wa84pce*ve + wa84pco*wa84pco*vo + wa84pca*wa84pca*va + wa84pcc*wa84pcc*vc
+ra84pne := (wa84pnn*wa84pen*vn + wa84pne*wa84pee*ve + wa84pna*wa84pea*va + wa84pnc*wa84pec*vc) / sqrt(qa84pn*qa84pe)
+ra84pno := (wa84pnn*wa84pon*vn + wa84pne*wa84poe*ve + wa84pna*wa84poa*va + wa84pnc*wa84poc*vc) / sqrt(qa84pn*qa84po)
+ra84pna := (wa84pnn*wa84pan*vn + wa84pne*wa84pae*ve + wa84pna*wa84paa*va + wa84pnc*wa84pac*vc) / sqrt(qa84pn*qa84pa)
+ra84pnc := (wa84pnn*wa84pcn*vn + wa84pne*wa84pce*ve + wa84pna*wa84pca*va + wa84pnc*wa84pcc*vc) / sqrt(qa84pn*qa84pc)
+ra84peo := (wa84pen*wa84pon*vn + wa84pee*wa84poe*ve + wa84peo*wa84poo*vo + wa84pea*wa84poa*va + wa84pec*wa84poc*vc) / sqrt(qa84pe*qa84po)
+ra84pea := (wa84pen*wa84pan*vn + wa84pee*wa84pae*ve + wa84peo*wa84pao*vo + wa84pea*wa84paa*va + wa84pec*wa84pac*vc) / sqrt(qa84pe*qa84pa)
+ra84pec := (wa84pen*wa84pcn*vn + wa84pee*wa84pce*ve + wa84peo*wa84pco*vo + wa84pea*wa84pca*va + wa84pec*wa84pcc*vc) / sqrt(qa84pe*qa84pc)
+ra84poa := (wa84pon*wa84pan*vn + wa84poe*wa84pae*ve + wa84poo*wa84pao*vo + wa84poa*wa84paa*va + wa84poc*wa84pac*vc) / sqrt(qa84po*qa84pa)
+ra84poc := (wa84pon*wa84pcn*vn + wa84poe*wa84pce*ve + wa84poo*wa84pco*vo + wa84poa*wa84pca*va + wa84poc*wa84pcc*vc) / sqrt(qa84po*qa84pc)
+ra84pac := (wa84pan*wa84pcn*vn + wa84pae*wa84pce*ve + wa84pao*wa84pco*vo + wa84paa*wa84pca*va + wa84pac*wa84pcc*vc) / sqrt(qa84pa*qa84pc)
+wa84lnn := 22 + lnsn2 + lnsmn1 + lnsmn2 + lnsmn3 + lnsmn8 + lnpn2 + lnpmn1 + lnpmn2 + lnpmn3 + lnpmn8
+wa84lne := 2*en1 + 2*emn5 + 2*emn6
+wa84lna := 2*an1 + san3 + 2*an4 + 2*an6 + 2*an7 + 2*an8 + 2*amn4 + samn5 + 2*amn6 + 2*amn7 + pan3 + pamn5
+wa84lnc := 2*cn1
+wa84len := 2*ne1 + 2*ne2 + 2*ne3 + 2*ne5 + 2*nme5 + 2*nme7
+wa84lee := 10 + lese2 + lese3 + lese5 + lese6 + lese7 + lese8 + lesme1 + lesme3 + lesme4 + lesme5 + lesme6 + lepe2 + lepe3 + lepe5 + lepe6 + lepe7 + lepe8 + lepme1 + lepme3 + lepme4 + lepme5 + lepme6
+wa84leo := 2*oe4
+wa84lea := 2*ae6 + 2*ae8 + 2*ame1 + 2*ame2 + 2*ame5 + 2*ame8
+wa84lec := 2*ce2 + 2*cme4
+wa84lon := sno1 + sno3 + sno5 + 2*no6 + 2*no7 + sno8 + pno1 + pno3 + pno5 + pno8
+wa84loe := 2*eo1 + 2*eo4 + 2*eo7
+wa84loo := 28 + loso1 + loso3 + losmo5 + losmo8 + lopo1 + lopo3 + lopmo5 + lopmo8
+wa84loa := sao1 + 2*ao3 + 2*ao5 + 2*ao6 + 2*ao7 + sao8 + 2*ao9 + 2*amo1 + 2*amo3 + 2*amo5 + pao1 + pao8
+wa84loc := 2*co2 + sco4 + 2*co6 + 2*co7 + 2*co8 + 2*co9 + 2*co10 + 2*cmo1 + 2*cmo4 + pco4
+wa84lan := 2*na1 + 2*na2 + 2*na3 + 2*na4 + 2*na8 + 2*nma3 + 2*nma5 + 2*nma6 + 2*nma8
+wa84lae := 2*ea1 + 2*ea2 + 2*ea3 + 2*ea5 + 2*ea6 + 2*ea8 + 2*ema1 + 2*ema3 + 2*ema5 + 2*ema6 + 2*ema7 + 2*ema8
+wa84lao := 2*oa5 + 2*oma7
+wa84laa := 6 + lsa1 + lsa3 + lsa4 + lasa5 + lasa6 + lasa7 + lasa8 + lsm1 + lsm3 + lsm4 + lsm5 + lsm6 + lsm7 + lsm8 + lpa1 + lpa3 + lpa4 + lapa5 + lapa6 + lapa7 + lapa8 + lpm1 + lpm3 + lpm4 + lpm5 + lpm6 + lpm7 + lpm8
+wa84lac := 2*ca1 + 2*ca4 + 2*ca9 + 2*cma3
+wa84lcn := 2*nc1 + 2*nc9
+wa84lce := sec5 + sec8 + 2*emc6 + pec5 + pec8
+wa84lco := soc6 + poc6
+wa84lca := 2*ac9 + 2*amc7 + 2*amc8
+wa84lcc := 18 + lcsc2 + lcsc3 + lcsc5 + lcsc6 + lcsmc1 + lcsmc3 + lcsmc4 + lcsmc6 + lcpc2 + lcpc3 + lcpc5 + lcpc6 + lcpmc1 + lcpmc3 + lcpmc4 + lcpmc6
+qa84ln := wa84lnn*wa84lnn*vn + wa84lne*wa84lne*ve + wa84lna*wa84lna*va + wa84lnc*wa84lnc*vc
+qa84le := wa84len*wa84len*vn + wa84lee*wa84lee*ve + wa84leo*wa84leo*vo + wa84lea*wa84lea*va + wa84lec*wa84lec*vc
+qa84lo := wa84lon*wa84lon*vn + wa84loe*wa84loe*ve + wa84loo*wa84loo*vo + wa84loa*wa84loa*va + wa84loc*wa84loc*vc
+qa84la := wa84lan*wa84lan*vn + wa84lae*wa84lae*ve + wa84lao*wa84lao*vo + wa84laa*wa84laa*va + wa84lac*wa84lac*vc
+qa84lc := wa84lcn*wa84lcn*vn + wa84lce*wa84lce*ve + wa84lco*wa84lco*vo + wa84lca*wa84lca*va + wa84lcc*wa84lcc*vc
+ra84lne := (wa84lnn*wa84len*vn + wa84lne*wa84lee*ve + wa84lna*wa84lea*va + wa84lnc*wa84lec*vc) / sqrt(qa84ln*qa84le)
+ra84lno := (wa84lnn*wa84lon*vn + wa84lne*wa84loe*ve + wa84lna*wa84loa*va + wa84lnc*wa84loc*vc) / sqrt(qa84ln*qa84lo)
+ra84lna := (wa84lnn*wa84lan*vn + wa84lne*wa84lae*ve + wa84lna*wa84laa*va + wa84lnc*wa84lac*vc) / sqrt(qa84ln*qa84la)
+ra84lnc := (wa84lnn*wa84lcn*vn + wa84lne*wa84lce*ve + wa84lna*wa84lca*va + wa84lnc*wa84lcc*vc) / sqrt(qa84ln*qa84lc)
+ra84leo := (wa84len*wa84lon*vn + wa84lee*wa84loe*ve + wa84leo*wa84loo*vo + wa84lea*wa84loa*va + wa84lec*wa84loc*vc) / sqrt(qa84le*qa84lo)
+ra84lea := (wa84len*wa84lan*vn + wa84lee*wa84lae*ve + wa84leo*wa84lao*vo + wa84lea*wa84laa*va + wa84lec*wa84lac*vc) / sqrt(qa84le*qa84la)
+ra84lec := (wa84len*wa84lcn*vn + wa84lee*wa84lce*ve + wa84leo*wa84lco*vo + wa84lea*wa84lca*va + wa84lec*wa84lcc*vc) / sqrt(qa84le*qa84lc)
+ra84loa := (wa84lon*wa84lan*vn + wa84loe*wa84lae*ve + wa84loo*wa84lao*vo + wa84loa*wa84laa*va + wa84loc*wa84lac*vc) / sqrt(qa84lo*qa84la)
+ra84loc := (wa84lon*wa84lcn*vn + wa84loe*wa84lce*ve + wa84loo*wa84lco*vo + wa84loa*wa84lca*va + wa84loc*wa84lcc*vc) / sqrt(qa84lo*qa84lc)
+ra84lac := (wa84lan*wa84lcn*vn + wa84lae*wa84lce*ve + wa84lao*wa84lco*vo + wa84laa*wa84lca*va + wa84lac*wa84lcc*vc) / sqrt(qa84la*qa84lc)

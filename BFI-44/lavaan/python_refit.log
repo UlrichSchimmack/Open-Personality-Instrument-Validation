@@ -1,0 +1,7 @@
+nfree (covariance only) 577 total 745 input moments eigenvalue 0.06309206556441353
+Mplus printed estimates evaluated at printed sample stats {'chisq': np.float64(20310.490012349044), 'df': 13619.0, 'loglik': np.float64(-99854.84657299782), 'baseline_chisq': np.float64(70274.42288095484), 'cfi': np.float64(0.8810326120380751), 'rmsea': np.float64(0.03010850306761465), 'max_gradient': 1.2097227941176514, 'min_eigenvalues': [0.013, 0.12]}
+iteration 20 chi2 20310.1478
+CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL 39 42
+refitted {'chisq': np.float64(20310.14780180916), 'df': 13619.0, 'loglik': np.float64(-99854.67546772787), 'baseline_chisq': np.float64(70274.42288095484), 'cfi': np.float64(0.8810386961679159), 'rmsea': np.float64(0.03010773316593305), 'max_gradient': 4.350638581788301e-06, 'min_eigenvalues': [0.013156024298044251, 0.11973187296487196]}
+parameter RMSE 0.0007389451495029398 max difference 0.00390959923354206
+Max absolute intended-variance difference (percentage points): 0.11340973873412352

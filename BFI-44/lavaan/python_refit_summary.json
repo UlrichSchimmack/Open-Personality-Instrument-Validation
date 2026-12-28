@@ -1,0 +1,41 @@
+{
+  "source": "Rounded Mplus sample moments; independent Python ML fit, not lavaan",
+  "mplus_exact": {
+    "chisq": 20298.072,
+    "df": 13619,
+    "loglik": -99859.197,
+    "baseline_chisq": 70255.221,
+    "cfi": 0.881,
+    "rmsea": 0.03
+  },
+  "printed_parameters": {
+    "chisq": 20310.490012349044,
+    "df": 13619.0,
+    "loglik": -99854.84657299782,
+    "baseline_chisq": 70274.42288095484,
+    "cfi": 0.8810326120380751,
+    "rmsea": 0.03010850306761465,
+    "max_gradient": 1.2097227941176514,
+    "min_eigenvalues": [
+      0.013,
+      0.12
+    ]
+  },
+  "refitted": {
+    "chisq": 20310.14780180916,
+    "df": 13619.0,
+    "loglik": -99854.67546772787,
+    "baseline_chisq": 70274.42288095484,
+    "cfi": 0.8810386961679159,
+    "rmsea": 0.03010773316593305,
+    "max_gradient": 4.350638581788301e-06,
+    "min_eigenvalues": [
+      0.013156024298044251,
+      0.11973187296487196
+    ]
+  },
+  "optimizer": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+  "iterations": 39,
+  "parameter_rmse": 0.0007389451495029398,
+  "max_absolute_difference": 0.00390959923354206
+}
